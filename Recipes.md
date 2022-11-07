@@ -5,4 +5,5 @@
 * Minecarts with furnaces have new crafting recipes.
 * Minecarts with hoppers have new crafting recipes.
 * Minecarts with tnt have new crafting recipes.
+* Stone tools can also be crafted with mossy stone, andesite, diorite, granite, dripstone, stone and deepslate.
 * Wooden tools and sticks can be burnt on campfires to get torches.
