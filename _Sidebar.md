@@ -1,3 +1,6 @@
 * [Home](https://github.com/CiscuLog/Survivor-s-Elegy/wiki)
-* [Worldgen](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/World-Generation)
+* [Entities](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entities)
+* [Gameplay](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Gameplay)
 * [Items](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Items)
+* [Recipes](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Recipes)
+* [Worldgen](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/World-Generation)
