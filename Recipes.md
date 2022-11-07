@@ -1,0 +1,8 @@
+* Bamboo can be used in place of sticks on every vanilla recipe. The opposite is not the case.
+* Colored beds can be tinted to other colors.
+* Jack'o lanterns have a shapeless recipe.
+* Minecarts with chests have new crafting recipes.
+* Minecarts with furnaces have new crafting recipes.
+* Minecarts with hoppers have new crafting recipes.
+* Minecarts with tnt have new crafting recipes.
+* Wooden tools and sticks can be burnt on campfires to get torches.
