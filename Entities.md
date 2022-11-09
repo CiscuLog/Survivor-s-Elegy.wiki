@@ -1,0 +1,46 @@
+# Vanilla changes
+## Blazes
+Will only spawn on [Metamorphic Caves](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Biomes#metamorphic-caves).
+## Creepers
+Will spawn with a random fuse time between 1 and 2 seconds.
+## Drowneds
+Can spawn wearing copper helmet and chestplates. Can also spawn holding tridents and fishing rods.
+Baby Drowneds will hold big tridents unobtainable to the player.
+## Endermen
+Can spawn already holding natural blocks from all three dimensions.
+## Frogs
+Will also eat silverfish and endermites.
+## Hoglins
+A Hoglin killed by a charged creeper will drop their head.
+Will not zombify naturally outside the nether. Alternatively, can be zombified by inflicting the Phage effect on them.
+## Husks
+Can spawn holding a wide variety of items and weapons.
+## Iron Golems
+Walk nearly as fast as on land when underwater.
+## Item Frames
+Will be invisible when displaying certain items.
+## Illagers
+Will hold torches on their offhands if the area they're in is dark enough.
+## Pigs
+Will give birth to a litter between 1 to 4 piglets.
+## Piglins
+A Piglin killed by a charged creeper will drop their head.
+Will not zombify naturally outside the nether. Alternatively, can be zombified by inflicting the Phage effect on them.
+Will spawn holding custom shields on their offhands.
+## Pillager Patrol Leaders
+Will drop a Patrol Compass when killed by a player.
+## Players
+Will drop their heads when killed by a charged Creeper.
+## Skeletons
+Will spawn holding a wide range of weapons, as well as shields. Whill only drop arrows if holding a bow. 
+## Villagers
+Nitwits no longer exist. Expert Cartographers will sell Dark Cave Explorer Maps.
+## Wandering Traders
+Will always sell Enchanter Guides.
+### Trader Llamas
+Will spawn chested and wearing different carpets.
+## Wither Skeletons
+Will spawn wearing golden gear.
+
+# New entities
+## [Fire Springs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fire-Springs)
