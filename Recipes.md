@@ -1,3 +1,4 @@
+# Vanilla Changes
 * Bamboo can be used in place of sticks on every vanilla recipe. The opposite is not the case.
 * Colored beds can be tinted to other colors.
 * Jack'o lanterns have a shapeless recipe.
