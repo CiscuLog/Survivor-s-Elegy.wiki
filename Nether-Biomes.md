@@ -1,3 +1,5 @@
+Nether Wart generates near lava lakes on all nether biomes except soul sand valleys.
+
 # Withering Grounds
 The withered grounds is a biome only present on the nether. Its surface is based on Blackstone caves with streams of basalt covering the floor. Basalt trees with blackstone leaves and fruits of crying obsidian grow on the basalt streams. Gilded Blackstone is the main ore that can be found in this biome.
 
