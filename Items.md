@@ -1,31 +1,31 @@
 # Food
-* Drowned and Husk Flesh
+* [Drowned and Husk Flesh](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Drops#rotten-flesh-variants)
 * New Fish
-* Crimson Stew
-* Warped Stew
-* Warped Wart
-* Warped Wart Stew
+* [Crimson Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#crimson-stew)
+* [Warped Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-stew)
+* [Warped Wart](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-wart)
+* [Warped Wart Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-wart-stew)
 
 # Tools
 * Copper Tools
-* Bee Counter
-* Dark Cave Explorer Map
-* Enchanted Saddle
-* Patrol Leader Compass
-* Netherite Horse Armor
-* Waxed Horse Armor
-* Witch Books
+* [Bee Counter](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Bee-Counter)
+* [Dark Cave Explorer Map](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Dark-Cave-Explorer-Map)
+* [Enchanted Saddle](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanted-Saddle)
+* [Patrol Leader Compass](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Patrol-Leader-Compass)
+* [Netherite Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Netherite-Horse-Armor)
+* [Waxed Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Wax-Horse-Armor)
+* [Witch Books](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Swamp-Huts)
 
 # Weapons
 * Combat Stick
 * Copper Trident
 * Copper Armor
 * Phage Arrow
-* Piglin Brute Shield
-* Piglin Shields
+* [Piglin Brute Shield](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Piglin-Shields#brute-shield)
+* [Piglin Shields](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Piglin-Shields)
 
 # Misc
-* Enchanter Book
+* [Enchanter Book](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanter's-Guide)
 * Frog Leg
-* Shutters
+* [Shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters)
 * Withered Bones
