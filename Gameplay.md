@@ -1,4 +1,4 @@
-##Game Changers
+## Big Features
 * [Daytime Extender](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Daytime-Extender)
 * [Fishing](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fishing)
 * [Last Death Message](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Last-Death-Message)
