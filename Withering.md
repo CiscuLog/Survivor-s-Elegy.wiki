@@ -12,3 +12,7 @@ Staying on dimensions other than the nether will cure the mob from withering, re
 
 ### Eating Warped Wart Food
 Eating [Warped Wart](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-wart) or [Warped Wart Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-wart-stew) will remove several minutes of withering to the player when eaten, the limit being at 20 extra minutes of withering immunity. Eating this kind of food food will also increase [warped food poisoning](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Warped-Food-Poisoning).
+
+## Exceptions
+### Skeletons
+Withered skeletons wont' die after being damaged by the withering. Instead, they'll turn into Wither Skeletons, keeping all their equipment and relevant data, except for their UUID and other minor tags.
