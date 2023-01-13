@@ -5,16 +5,16 @@ Rotting entities include: drowneds, husks, zoglins, zombies, zombie horses, zomb
 ## Rotting differences
 Not all entities that rot will turn into normal skeletons. Only Drowneds, Zombies and Husks will turn into regular skeletons, while other entities will be treated differently.
 
-###Zombie Villagers
+### Zombie Villagers
 Zombie Villagers will turn into regular skeletons with long, villager-like skulls. Since that skulls are worn by the skeleton and count as a hat, they won't burn under sunlight. There's an individual skull for each villager profession.
 
 A zombie villager that's being cured will halt its rotting process.
 
-###Zombified Piglins
+### Zombified Piglins
 Zombified Piglins will turn into regular skeletons with wide, piglin-like skulls. Since that skulls are worn by the skeleton and count as a hat, they won't burn under sunlight. If the zombified piglin is wearing a helmet at the moment of the transformation, a special skull with the helmet texture will be worn by the new skeleton. This only happens if the piglin is wearing golden, chainmail or netherite helmets.
 
-###Zombie Horses
-Zombie Horses will turn into skeleton horses. A zombie horse will not rot if they had the [wax horse armor](https://survivorselegy.fandom.com/wiki/Wax_Horse_Armor) on when they got zombified.
+### Zombie Horses
+Zombie Horses will turn into skeleton horses. A zombie horse will not rot if they had the [wax horse armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Wax-Horse-Armor) on when they got zombified.
 
-###Zoglins
+### Zoglins
 Zoglins will just die when they rot completely, since there's no equivalent skeleton-like entity for them.
