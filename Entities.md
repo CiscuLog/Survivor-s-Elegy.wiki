@@ -39,6 +39,10 @@ Nitwits no longer exist. Expert Cartographers will sell Dark Cave Explorer Maps.
 Will always sell Enchanter Guides.
 ### Trader Llamas
 Will spawn chested and wearing different carpets.
+## Wardens
+Wardens will bury themselves and despawn when having low health.
+
+Playing goat horns will instantly anger wardens on a 100 block radius.
 ## Wither Skeletons
 Will spawn wearing golden gear.
 
