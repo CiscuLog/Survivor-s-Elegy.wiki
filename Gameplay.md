@@ -1,6 +1,7 @@
 ## Big Features
 * [Daytime Extender](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Daytime-Extender)
 * [Fishing](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fishing)
+* [Stealth Sneaking](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Stealth-Sneaking)
 * [Last Death Message](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Last-Death-Message)
 * [Rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting)
 * [Warped Food Poisoning](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Warped-Food-Poisoning)
