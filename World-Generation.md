@@ -3,4 +3,4 @@ Survivor's Elegy has a bunch of worldgen features.
 * [Wandering Trader Tents](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Wandering-Trader-Tents)
 * [Improved Swamp Huts](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Swamp-Huts)
 * [Mineshafts](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Mineshafts)
-* Desert Wells
+* [Desert Wells](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Desert-Well)
