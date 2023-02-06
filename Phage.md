@@ -31,6 +31,12 @@ Infected horses will turn into Zombie Horses. If the horse is wearing a Waxed Ho
 ### Hoglins
 Infected Hoglins turn into Zoglins
 
+### Allays
+Infected Allays will turn into Vexes
+
+### Rabbits
+Infected Rabbits will become aggressive and turn into Killer Rabbits
+
 ### Undead mobs
 Undead entities will benefit from getting the Phage effect, actively healing them.
 
