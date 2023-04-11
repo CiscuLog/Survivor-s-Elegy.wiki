@@ -32,7 +32,9 @@ Will drop a Patrol Compass when killed by a player.
 ## Players
 Will drop their heads when killed by a charged Creeper.
 ## Skeletons
-Will spawn holding a wide range of weapons, as well as shields. Whill only drop arrows if holding a bow. 
+Will spawn holding a wide range of weapons, as well as shields. Will only drop arrows if holding a bow.
+
+Piglin Skeletons can be found in the nether, and Villager Skeletons can spawn both on the overworld and rarely the nether.
 ## Villagers
 Nitwits no longer exist. Expert Cartographers will sell Dark Cave Explorer Maps.
 ## Wandering Traders
@@ -41,6 +43,10 @@ Will always sell Enchanter Guides.
 Will spawn chested and wearing different carpets.
 ## Wardens
 Wardens will bury themselves and despawn when having low health.
+## Zombies
+Will spawn holding a wide range of weapons, as well as shields. 
+
+Baby zombies can spawn riding already existing [entities](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Datapack_Survivors_Elegy/data/siscu/tags/entity_types/zombie_rideable.json).
 
 Playing goat horns will instantly anger wardens on a 100 block radius.
 ## Wither Skeletons
