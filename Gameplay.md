@@ -1,4 +1,5 @@
 ## Big Features
+* [Creeper Fuse Time Randomiser](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Creeper-Fuse-Time)
 * [Daytime Extender](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Daytime-Extender)
 * [Fishing](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fishing)
 * [Stealth Sneaking](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Stealth-Sneaking)
