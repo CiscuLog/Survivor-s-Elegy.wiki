@@ -2,7 +2,7 @@
 ## Blazes
 Will only spawn on [Metamorphic Caves](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Biomes#metamorphic-caves).
 ## Creepers
-Will spawn with a random fuse time between 1 and 2 seconds.
+Will spawn with a configurable [random fuse time](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Creeper-Fuse-Time).
 ## Drowneds
 Can spawn wearing copper helmet and chestplates. Can also spawn holding tridents and fishing rods.
 Baby Drowneds will hold big tridents unobtainable to the player.
@@ -27,6 +27,8 @@ Will give birth to a litter between 1 to 4 piglets.
 A Piglin killed by a charged creeper will drop their head.
 Will not zombify naturally outside the nether. Alternatively, can be zombified by inflicting the Phage effect on them.
 Will spawn holding custom shields on their offhands.
+## Piglin Brutes
+Will Spawn using headgear and new unique axe designs.
 ## Pillager Patrol Leaders
 Will drop a Patrol Compass when killed by a player.
 ## Players
