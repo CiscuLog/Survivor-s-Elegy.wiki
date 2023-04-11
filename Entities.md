@@ -43,12 +43,12 @@ Will always sell Enchanter Guides.
 Will spawn chested and wearing different carpets.
 ## Wardens
 Wardens will bury themselves and despawn when having low health.
+
+Playing goat horns will instantly anger wardens on a 100 block radius.
 ## Zombies
 Will spawn holding a wide range of weapons, as well as shields. 
 
 Baby zombies can spawn riding already existing [entities](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Datapack_Survivors_Elegy/data/siscu/tags/entity_types/zombie_rideable.json).
-
-Playing goat horns will instantly anger wardens on a 100 block radius.
 ## Wither Skeletons
 Will spawn wearing golden gear.
 
