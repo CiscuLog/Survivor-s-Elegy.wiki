@@ -1,6 +1,9 @@
 Survivor's Elegy has a bunch of worldgen features.
 * [New Nether Biomes](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Biomes)
+* [Piglin Crevices](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Piglin-Crevices)
 * [Wandering Trader Tents](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Wandering-Trader-Tents)
 * [Improved Swamp Huts](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Swamp-Huts)
 * [Mineshafts](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Mineshafts)
 * [Desert Wells](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Desert-Well)
+### No Spawners
+Survivor's Elegy makes his best effort to completely remove spawners from vanila generation. This aims for balancing out the progression tree, removing xp farms from the equation. Currently the only vanilla spawners generating with the pack are magma cubes on bastions and silverfish on strongholds.
