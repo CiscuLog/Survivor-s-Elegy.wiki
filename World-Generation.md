@@ -6,4 +6,4 @@ Survivor's Elegy has a bunch of worldgen features.
 * [Mineshafts](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Mineshafts)
 * [Desert Wells](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Desert-Well)
 ### No Spawners
-Survivor's Elegy makes his best effort to completely remove spawners from vanila generation. This aims for balancing out the progression tree, removing xp farms from the equation. Currently the only vanilla spawners generating with the pack are magma cubes on bastions and silverfish on strongholds.
+Survivor's Elegy makes his best effort to completely remove spawners from vanilla generation. This aims for balancing out the progression tree, removing xp farms from the equation. Currently the only vanilla spawners generating with the pack are magma cubes on bastions and silverfish on strongholds.
