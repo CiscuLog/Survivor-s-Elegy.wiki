@@ -7,7 +7,7 @@
 * [Warped Wart Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-wart-stew)
 
 # Tools
-* Copper Tools
+* [Copper Tools](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear)
 * [Bee Counter](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Bee-Counter)
 * [Dark Cave Explorer Map](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Dark-Cave-Explorer-Map)
 * [Enchanted Saddle](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanted-Saddle)
@@ -19,7 +19,7 @@
 # Weapons
 * Combat Stick
 * Copper Trident
-* Copper Armor
+* [Copper Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear)
 * [Phage Arrow](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage-Arrow)
 * [Piglin Brute Shield](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Piglin-Shields#brute-shield)
 * [Piglin Shields](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Piglin-Shields)
