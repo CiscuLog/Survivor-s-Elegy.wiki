@@ -52,7 +52,7 @@ Will spawn holding a wide range of weapons, as well as shields.
 
 Baby zombies can spawn riding already existing [entities](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Datapack_Survivors_Elegy/data/siscu/tags/entity_types/zombie_rideable.json).
 ## Wither Skeletons
-Will spawn wearing golden gear.
+Will spawn wearing golden gear. Will drop withered bones instead of regular bones.
 
 # New entities
 ## [Fire Springs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fire-Springs)
