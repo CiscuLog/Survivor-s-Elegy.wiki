@@ -3,7 +3,7 @@ Survivor's Elegy is a Minecraft Java datapack which adds a multitude of features
 
 The datapack is designed to be intuitive and discovered through the gameplay, but some features might be more difficult to discover. This wiki's purpose is to serve as an informative guide for both recurrent and future players.
 # The Wiki
-This wiki is up-to date to the pack version alpha 0.6.2
+This wiki is up-to date to the pack version alpha 0.7.0
 
 # Download
 The official pack download is on CurseForge. The current version is Alpha 0.5.0.
