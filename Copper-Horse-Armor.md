@@ -1,4 +1,4 @@
-The copper horse armor is a craftable horse armor made with copper. It gives 9 points of protection to the horse wearing it.
+The copper horse armor is a craftable horse armor made with copper. It gives 4 points of protection to the horse wearing it.
 
 ## Obtaining
 ### Crafting
