@@ -10,5 +10,9 @@
 * [Zombifying and Phage effect](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage)
 
 ## Small features
+### Allays and Note Blocks
+Interacting with a note block will display the sorrounding Allay's note block connections. This effect lasts 1 second.
 ### Bell and Echo Shards
 Ringing a bell while holding an echo shard will grant the glowing effect for 5 seconds on entities up to 48 blocks from the player, as well as darkness for 7 seconds to all players up to 32 blocks from the player who rung the bell.
+### Suspicious Blocks Creation
+Items can now be pushed into sand ang gravel to make suspicious blocks. For that, place an item frame on the side of the block you want to insert the item in. Place the item on the frame. Place a button on the same block side and push it. The button and item frame will be consumed, and the block will turn into a suspicious block. The items can only be retrieved by brushing them out, and can be easily destroyed by not handling the block correctly.
