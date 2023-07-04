@@ -2,6 +2,8 @@ The enchanted saddle is an item that can be equipped by horses, mules, donkeys, 
 
 ## Obtaining
 ### Smithing
+![](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Texturepack_Survivors_Elegy/assets/siscu_se/textures/font/recipes/smithing_enchanted_saddle.png)
+
 The enchanted saddle can be obtained by merging an [enchanter's guide](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanter's-Guide), a saddle and lapis lazuli in the smithing table.
 
 ## Equipping
