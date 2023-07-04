@@ -2,4 +2,6 @@ Sturdier Horse Armor, behaves like diamond horse armor except for an extra 10% o
 Unlike all other netherite items, this armor will get destroyed by fire.
 # Obtaining
 ## Smithing
-It can be obtained by upgrading 1 diamond horse armor with 1 netherite ingot on the smithing table.
+![](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Texturepack_Survivors_Elegy/assets/siscu_se/textures/font/recipes/smithing_netherite_horse_armor.png)
+
+It can be obtained by upgrading a diamond horse armor on the smithing table.
