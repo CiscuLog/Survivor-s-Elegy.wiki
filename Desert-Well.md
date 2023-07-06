@@ -1,5 +1,8 @@
 A desert well is a structure that generates on deserts.
 
+## Construction
+Desert wells are built of sandstone blocks and slabs with a water source inside. Underneath the water source, there are some suspicious sand blocks that can be excavated using a brush to get various items.
+
 ##  Behaviour
 Tossing a golden ingot on an active filled well will empty the well and spawn some loot. If multiple ingots are thrown the well will only consume one.
 
