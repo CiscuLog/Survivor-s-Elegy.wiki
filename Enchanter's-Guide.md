@@ -17,3 +17,5 @@ Replaces the book on the vanilla's Enchanting Table recipe.
 It's used to upgrade a Saddle to an [Enchanted Saddle](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanted-Saddle).
 
 It's also used to craft Enchanted Golden Apples.
+## Chiseled Bookshelf
+Enchanter guides can be stored on Chiseled Bookshelves.
