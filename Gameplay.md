@@ -10,6 +10,10 @@
 * [Zombifying and Phage effect](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage)
 
 ## Small features
+### Tweaked block drops
+* Chiseled Bookshelves can be destroyed without silk touch
+* Mob Spawners drop 2-4 chains
+* Dragon Egg items display the dragon slayer when destroyed by pistons.
 ### Allays and Note Blocks
 Interacting with a note block will display the sorrounding Allay's note block connections. This effect lasts 1 second.
 ### Bell and Echo Shards
