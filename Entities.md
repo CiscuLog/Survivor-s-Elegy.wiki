@@ -5,16 +5,20 @@ Will only spawn on [Metamorphic Caves](https://github.com/CiscuLog/Survivor-s-El
 Will spawn with a configurable [random fuse time](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Creeper-Fuse-Time).
 ## Drowneds
 Can spawn wearing copper helmet and chestplates. Can also spawn holding tridents and fishing rods.
+
 Baby Drowneds will hold big tridents unobtainable to the player.
+
+They will drop [Humid Rotten Flesh](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Drops) when killed.
 ## Endermen
 Can spawn already holding natural blocks from all three dimensions.
 ## Frogs
 Will also eat silverfish and endermites.
 ## Hoglins
 A Hoglin killed by a charged creeper will drop their head.
-Will not zombify naturally outside the nether. Alternatively, can be zombified by inflicting the Phage effect on them.
+
+Hoglins will not zombify naturally outside the nether. Alternatively, they can be zombified by being inflicted the [Phage effect](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage).
 ## Husks
-Can spawn holding a wide variety of items and weapons.
+Can spawn holding a wide variety of items and weapons. They will drop [Dry Rotten Flesh](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Drops) when killed.
 ## Iron Golems
 Walk nearly as fast as on land when underwater.
 ## Item Frames
@@ -24,23 +28,27 @@ Will hold torches on their offhands if the area they're in is dark enough.
 ## Pigs
 Will give birth to a litter between 1 to 4 piglets.
 ## Piglins
-A Piglin killed by a charged creeper will drop their head.
-Will not zombify naturally outside the nether. Alternatively, can be zombified by inflicting the Phage effect on them.
-Will spawn holding custom shields on their offhands.
+Piglins will spawn wearing new gear and weapons, such as custom [piglin Shields](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Piglin-Shields).
+
+Piglins will not zombify naturally outside the nether. Alternatively, they can be zombified by being inflicted the [Phage effect](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage).
 ## Piglin Brutes
 Will Spawn using headgear and new unique axe designs.
 ## Pillager Patrol Leaders
-Will drop a Patrol Compass when killed by a player.
+Will drop a [Patrol Leader Compass](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Patrol-Leader-Compass) when killed by a player.
 ## Players
 Will drop their heads when killed by a charged Creeper.
 ## Skeletons
 Will spawn holding a wide range of weapons, as well as shields. Will only drop arrows if holding a bow.
 
-Piglin Skeletons can be found in the nether, and Villager Skeletons can spawn both on the overworld and rarely the nether.
+Piglin Skeletons can be found in the nether wearing piglin gear, and Villager Skeletons can spawn both on the overworld and rarely the nether.
 ## Villagers
-Nitwits no longer exist. Expert Cartographers will sell Dark Cave Explorer Maps.
+Nitwits no longer exist.
+
+Expert Cartographers will sell Dark Cave Explorer Maps. Master Armorers will sell [Chainmail Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Chainmail-Horse-Armor).
 ## Wandering Traders
-Will always sell Enchanter Guides.
+Will always sell Enchanter Guides. They will also announce their presence by playing a goat horn.
+
+When killed by day, they will drop an invisibility potion. When killed by night, they will drop an empty bottle.
 ### Trader Llamas
 Will spawn chested and wearing different carpets.
 ## Wardens
@@ -51,8 +59,21 @@ Playing goat horns will instantly anger wardens on a 100 block radius.
 Will spawn holding a wide range of weapons, as well as shields. 
 
 Baby zombies can spawn riding already existing [entities](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Datapack_Survivors_Elegy/data/siscu/tags/entity_types/zombie_rideable.json).
+
+Some new zombies have been added.
+* Infected zombies are 1% of the zombies that spawn on the surface of the overworld. Marked with a tipped arrow on their bodies, they can infect the player with [Phage](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage).
+* Lush Zombies represent 50% of the zombies spawned on lush caves. They are zombies covered in dreapleaves.
+* Amethyst Zombies represent 1% of the zombies spawned underground. Each attack of them will grant blindness to the player.
 ## Wither Skeletons
-Will spawn wearing golden gear. Will drop withered bones instead of regular bones.
+Will spawn wearing golden gear.
+
+Most of the wither skeletons found on the nether will spawn as piglin wither skeletons, wearing the same gear as piglins. 
+
+A reduced amount will be regular wither skeletons, equipped with gear from the overworld and, in some instances, bows enchanted with flame.
+
+Rarely, they will spawn as illager wither skeletons.
+
+Wither skeletons will drop withered bones instead of regular bones, and Ribs Armor Trim Templates 1% of the time.
 
 # New entities
 ## [Fire Springs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fire-Springs)
