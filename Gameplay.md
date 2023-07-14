@@ -14,6 +14,10 @@
 * Chiseled Bookshelves can be destroyed without silk touch
 * Mob Spawners drop 2-4 chains
 * Dragon Egg items display the dragon slayer when destroyed by pistons.
+## Astrolabes
+Spyglasses will show the angle of the player's head above the hotbar when looking through them.
+## Daylight sensor reading
+Holding a Daylight Sensor on your hand wil display the light level on the player's location above the hotbar.
 ### Allays and Note Blocks
 Interacting with a note block will display the sorrounding Allay's note block connections. This effect lasts 1 second.
 ### Bell and Echo Shards
