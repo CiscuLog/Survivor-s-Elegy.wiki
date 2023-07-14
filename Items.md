@@ -19,8 +19,8 @@
 * [Witch Books](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Swamp-Huts)
 
 # Weapons
-* Combat Stick
-* Copper Trident
+* [Combat Stick](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Combat-Stick)
+* [Copper Trident](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Trident)
 * [Copper Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear)
 * [Phage Arrow](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage-Arrow)
 * [Piglin Brute Shield](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Piglin-Shields#brute-shield)
