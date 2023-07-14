@@ -23,4 +23,8 @@ Copper tools have the strength of iron, but are significantly less durable. The 
 * Copper Boots: 65
 
 ## Oxidisation
-Copper gear will oxidise over time when worn on the hand or any armor slot. Each item will go through the 4 stages of oxidisation, each stage lasting around 13 minutes. This feature is purely cosmetic, and doesn't change any significant characteristics of the item.
+Copper gear will oxidise over time when worn on the hand or any armor slot. Each item will go through the 4 stages of oxidisation, each stage lasting around 13 minutes.
+
+Each item will check the oxidisation levels of the rest of the armor items and the held item when trying to oxidise. If there are copper items with lower oxidisation levels, it won't oxidise.
+
+This feature is purely cosmetic, and doesn't change any significant characteristics of the item.
