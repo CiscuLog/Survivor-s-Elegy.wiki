@@ -1,4 +1,4 @@
-Phage is a status effect used for starting the zombifying process. Zombifying is a process that all mobs can go through. An infected mob will turn into a zombified entity after a set time of being applied the effect. If there's no zombified entity equivalent for said mob, it'll get damaged until they die.
+Phage is a status effect used for starting the zombifying process. Zombifying is a process that all mobs except zombies can go through. An infected mob will turn into a zombified entity after a set time of being applied the effect. If there's no zombified entity equivalent for said mob, it'll get damaged until they die.
 
 Phage replaces the unused vanilla Unluck status effect. Drinking milk will not get rid of the Phage, and the status effect will be reapplied showing the remaining time until zombification.
 
@@ -42,8 +42,10 @@ Infected Allays will turn into Vexes.
 ### Rabbits
 Infected Rabbits will become aggressive and turn into Killer Rabbits.
 
-### Undead mobs
-Undead entities will benefit from getting the Phage effect, actively healing them.
-
 ### Other
 Any other entity will get damaged by the Phage and die. Pets and named entities will display the death message "ENTITY succumbed to the Phage" or "ENTITY succumbed to the phage whilst fighting ATTACKER".
+
+##Configuration
+Phage can be disabled on the config menu. Type `/function siscu:config` or `/function siscu:phage` to access it.
+
+Disabling Phage will cure all zombified layers, make mobs unable to get ill, and infected zombies will no longer spawn.
