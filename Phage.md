@@ -48,4 +48,4 @@ Any other entity will get damaged by the Phage and die. Pets and named entities 
 ## Configuration
 Phage can be disabled on the config menu. Type `/function siscu:config` or `/function siscu:phage` to access it.
 
-Disabling Phage will cure all zombified layers, make mobs unable to get ill, and infected zombies will no longer spawn.
+Disabling Phage will cure all zombified layers, mobs will be unable to get ill, and infected zombies will no longer spawn.
