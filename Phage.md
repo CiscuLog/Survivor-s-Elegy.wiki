@@ -45,7 +45,7 @@ Infected Rabbits will become aggressive and turn into Killer Rabbits.
 ### Other
 Any other entity will get damaged by the Phage and die. Pets and named entities will display the death message "ENTITY succumbed to the Phage" or "ENTITY succumbed to the phage whilst fighting ATTACKER".
 
-##Configuration
+## Configuration
 Phage can be disabled on the config menu. Type `/function siscu:config` or `/function siscu:phage` to access it.
 
 Disabling Phage will cure all zombified layers, make mobs unable to get ill, and infected zombies will no longer spawn.
