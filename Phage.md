@@ -7,7 +7,7 @@ When infected by the Phage, the effect duration will represent the remaining tim
 
 There are 2 current ways of getting infected with Phage.
 * Getting hit by an [Infected Zombie](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entities#zombies) (50% chance). It will inflict weak phage.
-* Getting shot with a Phage Arrow. It will inflict strong phage.
+* Getting shot with a [Phage Arrow](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage-Arrow). It will inflict strong phage.
 ### Weak Phage
 Any entity struck with weak phage will turn into a zombie after 20 minutes of being infected.
 ### Strong Phage
