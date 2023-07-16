@@ -6,7 +6,7 @@ Phage replaces the unused vanilla Unluck status effect. Drinking milk will not g
 When infected by the Phage, the effect duration will represent the remaining time until zombification.
 
 There are 2 current ways of getting infected with Phage.
-* Getting hit by an Infected Zombie (50% chance). It will inflict weak phage.
+* Getting hit by an [Infected Zombie](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entities#zombies) (50% chance). It will inflict weak phage.
 * Getting shot with a Phage Arrow. It will inflict strong phage.
 ### Weak Phage
 Any entity struck with weak phage will turn into a zombie after 20 minutes of being infected.
