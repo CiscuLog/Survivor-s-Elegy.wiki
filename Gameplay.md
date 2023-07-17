@@ -10,6 +10,8 @@
 * [Zombifying and Phage effect](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage)
 
 ## Small features
+### Boats with Banners
+Riding an empty boat with a benner on your mainhand will place it in the back seat of the boat. Boats with banners can only carry 1 player.
 ### Tweaked block drops
 * Chiseled Bookshelves can be destroyed without silk touch
 * Mob Spawners drop 2-4 chains
