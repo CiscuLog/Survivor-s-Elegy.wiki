@@ -12,15 +12,15 @@ Copper tools and armor can be crafted like you would with any other tool materia
 
 ## Durability
 Copper tools have the strength of iron, but are significantly less durable. The durability values are the following:
-* Copper axe: 225
-* Copper Pickaxe: 225
-* Copper Hoe: 225
-* Copper Shovel: 225
+* Copper axe: 150
+* Copper Pickaxe: 150
+* Copper Hoe: 150
+* Copper Shovel: 150
 * Copper Sword: 150
-* Copper Helmet: 55
-* Copper Chestplate: 80
-* Copper Leggings: 75
-* Copper Boots: 65
+* Copper Helmet: 80
+* Copper Chestplate: 140
+* Copper Leggings: 125
+* Copper Boots: 95
 
 ## Oxidisation
 Copper gear will oxidise over time when worn on the hand or any armor slot. Each item will go through the 4 stages of oxidisation, each stage lasting around 13 minutes.
