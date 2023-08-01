@@ -31,3 +31,6 @@
 * [Frog Leg](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frog-Leg)
 * [Shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters)
 * [Withered Bones](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entities#wither-skeletons)
+
+# Administrator tools
+* [Config Book](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Config)
