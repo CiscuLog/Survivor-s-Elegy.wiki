@@ -43,6 +43,7 @@ Can be caught in the following biomes:
 * Jungle (all variants)
 * Dark Forest
 ### Trout
+Can be caught in the following biomes:
 * River (all variants)
 * Plains (all variants)
 * Peaks (all variants)
@@ -55,9 +56,28 @@ Can be caught in the following biomes:
 * Ice Spikes
 * Lush Caves
 ### Turbot
+Flat beige fish. Can be caught in the following biomes:
 * Shallow Oceans and Cold Oceans
 * Beach (all variants)
 * Stony Shore
 * Dripstone Caves
 * Deep Dark
+### Silver Hake
+Can be caught in the following biomes:
+* Ocean and Cold Oceans
+* Stony Shore
+* Mushroom Fields
+
 ## Non edible
+### Tropical Fish
+The vanilla Tropical fish. Can be caught in the following biomes:
+* Lukewarm and Warm Oceans
+* Lush Caves
+### Koi Carp
+White and red fish. Can be caught in the following biomes:
+* Flower Forest
+* Cherry Grove
+* Lush Caves
+### Pufferfish (both species)
+Consists of two species, the porcupine fish (vanilla pufferfish) and the pufferfish, a brown balloon-like fish. Can be caught in the following biomes:
+* Lukewarm and Warm Oceans
