@@ -2,7 +2,7 @@ Fishing in Survivor's Elegy depends on biomes.
 # Fish
 ## Edible
 ### Fish
-The fallback fish item. Can be caught in every biome, but the chances will decrease enormously if any other fish can be found in the same biome.
+The fallback fish item. Can be caught in any biome where none other fish species are found.
 ### Cod
 The vanilla cod, can be caught in the following biomes:
 * Ocean (all variants)
