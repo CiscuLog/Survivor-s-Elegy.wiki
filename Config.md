@@ -6,5 +6,5 @@ The Config Menu will only be given to the first player to join the world.
 ## Usage
 ### Administrator tool
 Using the book will call the function `siscu:config`. This will allow any player with the book to access the configuration menu, regardless of other permissions it might have.
-### Smelting
-The Config Menu can be smelted on a furnace to obtain 1 gold ingot.
+### Luring
+Due to the base item being a Warped Fungus on a Stick, the config menu can be used as such.
