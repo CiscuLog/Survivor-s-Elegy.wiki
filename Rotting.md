@@ -6,7 +6,10 @@ Rotting entities include: drowneds, husks, zoglins, zombies, zombie horses, zomb
 The default time for an entity to rot since spawn is 15 minutes minus a random amount between 0 and 10. This can be configured by accessing the config panel typing `/function siscu:config` or directly `/function siscu:rotting`
 
 ## Rotting differences
-Not all entities that rot will turn into normal skeletons. Only Drowneds, Zombies and Husks will turn into regular skeletons, while other entities will be treated differently.
+Not all entities that rot will turn into normal skeletons. Only Drowneds and Zombies will turn into regular skeletons, while other entities will be treated differently.
+
+### Husks
+Husks will turn into regular Skeletons with Husk robes. Those skeletons won't burn under sunlight.
 
 ### Zombie Villagers
 Zombie Villagers will turn into regular skeletons with long, villager-like skulls. Since that skulls are worn by the skeleton and count as a hat, they won't burn under sunlight. There's an individual skull for each villager profession.
