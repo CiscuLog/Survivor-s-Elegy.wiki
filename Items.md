@@ -25,10 +25,12 @@
 * [Phage Arrow](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage-Arrow)
 * [Piglin Brute Shield](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Piglin-Shields#brute-shield)
 * [Piglin Shields](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Piglin-Shields)
+* [Stray Robes](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Stray-Robes)
 
 # Misc
 * [Enchanter Book](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanter's-Guide)
 * [Frog Leg](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frog-Leg)
+* [Ravager Horn](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Ravager-Horn)
 * [Shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters)
 * [Withered Bones](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entities#wither-skeletons)
 
