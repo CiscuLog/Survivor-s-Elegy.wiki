@@ -13,6 +13,8 @@ They will drop [Humid Rotten Flesh](https://github.com/CiscuLog/Survivor-s-Elegy
 Can spawn already holding natural blocks from all three dimensions.
 ## Frogs
 Will also eat silverfish and endermites.
+## Guardians
+A blue [discharge](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear#electrical-discharges) will appear when a Guardian or Elder Guardian attacks a Player
 ## Hoglins
 A Hoglin killed by a charged creeper will drop their head.
 
@@ -49,6 +51,8 @@ Expert Cartographers will sell Dark Cave Explorer Maps. Master Armorers will sel
 Will always sell Enchanter Guides. They will also announce their presence by playing a goat horn.
 
 When killed by day, they will drop an invisibility potion. When killed by night, they will drop an empty bottle.
+
+They can spawn wit one of the llamas unleashed. On other instances they will spawn not with two llamas, but with a charge animal and a pet instead.
 ### Trader Llamas
 Will spawn chested and wearing different carpets.
 ## Wardens
