@@ -11,6 +11,8 @@ A bamboo combat stick can be crafted using the same pattern but using 3 bamboo i
 Entities holding Battle Sticks have a 0.085/1.0 chance of dropping the item they're holding.
 
 ## Durability
-Combat Sticks are unbreakable.
+Combat Sticks have a durability of 100. Bamboo Sticks have 200.
 ## Damage
-With a damage of 4 and a cooldown of 1.75, it deals a total of 7 DPS, placing it between stone and iron swords.
+With a damage of 3 and a cooldown of 1.75, it deals a total of 5,25 DPS.
+## Enchanting
+Combat Sticks can be enchanted with sword enchantments
