@@ -2,7 +2,7 @@ Item used to craft an Enchanting Table and an [Enchanted Saddle](https://github.
 
 ## Obtaining
 ### Trading
-Wandering traders will always sell 1 Guide for 2 Emeralds.
+Wandering traders will always sell 1 Guide for 2 Emeralds. Every time a guide is bought it will increase 2 Emeralds for the next Wandering Trader's Enchanter Guide trade. The max price for a guide is 64 Emeralds.
 ### Chest Loot
 Chests on Pillager Outposts will always contain 1 Guide.
 
