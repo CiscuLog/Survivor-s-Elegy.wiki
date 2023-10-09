@@ -3,8 +3,11 @@ Survivor's Elegy is a Minecraft Java datapack which adds a multitude of features
 
 The datapack is designed to be intuitive and discovered through the gameplay, but some features might be more difficult to discover. This wiki's purpose is to serve as an informative guide for both recurrent and future players.
 # The Wiki
-This wiki is up-to date to the pack version alpha 0.7.4.
+This wiki is up-to date to the pack version alpha 0.8.5
 
 # Download
-The official pack download is on CurseForge. The current version is Alpha 0.7.4.
-[https://www.curseforge.com/minecraft/customization/survivors-elegy/files](https://www.curseforge.com/minecraft/customization/survivors-elegy/files)
+The official pack downloads are on CurseForge and Modrinth.
+
+[CurseForge Download](https://www.curseforge.com/minecraft/customization/survivors-elegy/files)
+
+[Modrinth Download](https://modrinth.com/datapack/survivors-elegy/versions)
