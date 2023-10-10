@@ -13,6 +13,11 @@ Any entity struck with weak phage will turn into a zombie after 20 minutes of be
 ### Strong Phage
 Any entity struck with strong phage will turn into a zombie after 60 seconds of being infected.
 
+## Curing
+Milk cannot be used to get rid of the Phage. Drinking milk will momentaneously clear the effect, but it will be reapplied short after. The countdown won't be affected by this either.
+
+Players can only stop their zombification process by eating a Golden or Enchanted Golden Apple while weakened.
+
 ## Zombifying differences
 ### Players
 An infected player will suffer a few changes after being zombified. His base melee damage will be set at 2.5, his base speed reduced by 30% and staying in light levels of 15 will burn the player. The player's gamemode will automatically be set to adventure, losing all ability to place and break blocks.
