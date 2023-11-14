@@ -77,7 +77,7 @@ A reduced amount will be regular wither skeletons, equipped with gear from the o
 
 Rarely, they will spawn as illager wither skeletons.
 
-Wither skeletons will drop withered bones instead of regular bones, and Ribs Armor Trim Templates 1% of the time.
+Wither skeletons will drop withered bones instead of regular bones.
 
 # New entities
 ## [Fire Springs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fire-Springs)
