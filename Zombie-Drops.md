@@ -13,3 +13,5 @@ Will always drop 1 Big Dripleaf or 1 Small Dripleaf
 Will always drop 1 Amethyst Shard
 ### Infected Zombies
 Will always drop 1 Phage Arrow
+### Stray Zombies
+Have a 8.5% chance of dropping [Stray Robes](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Stray-Robes). If the zombie is holding a Bow, it will always drop 1 Slowness Tipped Arrow
