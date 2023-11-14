@@ -48,15 +48,19 @@ Nitwits no longer exist.
 
 Expert Cartographers will sell Dark Cave Explorer Maps. Master Armorers will sell [Chainmail Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Chainmail-Horse-Armor).
 ## Wandering Traders
-Will always sell Enchanter Guides. They will also announce their presence by playing a goat horn.
+Will always sell [Enchanter Guides](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanter's-Guide). They will also announce their presence by playing a goat horn.
 
 When killed by day, they will drop an invisibility potion. When killed by night, they will drop an empty bottle.
 
-They can spawn wit one of the llamas unleashed. On other instances they will spawn not with two llamas, but with a charge animal and a pet instead.
+They can spawn with one of the llamas unleashed. On other instances they will spawn not with two llamas, but with a charge animal and a pet instead.
+
+Holding an **Ominous Banner** near a Wandering Trader will enable the [Clandestine Market](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Clandestine-Market)
 ### Trader Llamas
 Will spawn chested and wearing different carpets.
+
+Sometimes one of the llamas following Wandering Traders will be unleashed, forming a caravan with the leashed llama.
 ## Wardens
-Wardens will bury themselves and despawn when having low health.
+Wardens will try to bury themselves and despawn when having low health.
 
 Playing goat horns will instantly anger wardens on a 100 block radius.
 ## Zombies
