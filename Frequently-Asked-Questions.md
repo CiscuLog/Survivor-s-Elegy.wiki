@@ -38,11 +38,11 @@ Not the recipes shown on the crafting table, but you can unlock the advancement 
 Type `/advancement grant @s from minecraft:datapack_recipes/root`
 
 
-### Why is my copper armor broken?
+### Why are copper armor textures broken?
 The internal shader used to render the armor breaks when using other Shaders. Remove your Shaders.
 
 
-### Why are my thrown copper tridents broken?
+### Why are thrown copper trident textures broken?
 When using Optifine some textures might not get resolved correctly for the tridents. This isn't permanent and reloading the game should fix it.
 
 
