@@ -6,8 +6,11 @@ Follow the instructions in the following link: [[LINK]](https://github.com/Ciscu
 ### Why is it not working when I type `siscu:config` or `survivors_elegy:config`?
 You need to have cheats enabled on your world (singleplayer) or OP permissions on a server.
 
+### How can I update between datapack versions?
+In `%appdata%/.minecraft/saves/*world save*/datapacks` Remove the old version and replace it with the datapack with the new version. Make sure to also update your world to the minecraft version that's compatible with the datapack.
 
-### How do I know if my datapack has updated?
+
+### How do I know if my datapack has been updated?
 The version number can be found on the config menu. Type `siscu:config` and check the last lines
 
 
