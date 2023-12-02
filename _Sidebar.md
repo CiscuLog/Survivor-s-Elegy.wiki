@@ -4,3 +4,4 @@
 * [Items](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Items)
 * [Recipes](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Recipes)
 * [Worldgen](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/World-Generation)
+* [F.A.Q.](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions)
