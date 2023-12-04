@@ -3,6 +3,12 @@
 Follow the instructions in the following link: [[LINK]](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/HOW_TO_INSTALL.txt)
 
 
+### Where can I find the resourcepack?
+On the CurseForge download the resourcepack comes with the datapack download. Unzip the file.
+
+On the Modrinth download the resourcepack is in the "Files" section of every version download page. Scroll a bit and you'll find it.
+
+
 ### Why is it not working when I type `siscu:config` or `survivors_elegy:config`?
 You need to have cheats enabled on your world (singleplayer) or OP permissions on a server.
 
@@ -11,13 +17,11 @@ In `%appdata%/.minecraft/saves/*world save*/datapacks` Remove the old version an
 
 
 ### How do I know if my datapack has been updated?
-The version number can be found on the config menu. Type `siscu:config` and check the last lines
+The version number can be found on the config menu. Type `siscu:config` and check the last lines.
 
 
-### Where can I find the resourcepack?
-On the CurseForge download the resourcepack comes with the datapack download. Unzip the file.
-
-On the Modrinth download the resourcepack is in the "Files" section of every version download page. Scroll a bit and you'll find it.
+### How do I uninstall the Datapack without corrupting my world save?
+Follow the instructions in the following link: [[LINK]](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/HOW_TO_UNINSTALL.txt)
 
 
 ## Gameplay
@@ -44,10 +48,6 @@ The internal shader used to render the armor breaks when using other Shaders. Re
 
 ### Why are thrown copper trident textures broken?
 When using Optifine some textures might not get resolved correctly for the tridents. This isn't permanent and reloading the game should fix it.
-
-
-### How do I uninstall the Datapack without corrupting my world save?
-Follow the instructions in the following link: [[LINK]](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/HOW_TO_UNINSTALL.txt)
 
 ## Compatibility
 ### Is the pack multiplayer friendly?
