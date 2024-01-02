@@ -9,15 +9,16 @@ On the CurseForge download the resourcepack comes with the datapack download. Un
 On the Modrinth download the resourcepack is in the "Files" section of every version download page. Scroll a bit and you'll find it.
 
 
-### Why is it not working when I type `siscu:config` or `survivors_elegy:config`?
+### Why is it not working when I type `survivors_elegy:config` or `siscu:config`?
 You need to have cheats enabled on your world (singleplayer) or OP permissions on a server.
+
 
 ### How can I update between datapack versions?
 In `%appdata%/.minecraft/saves/*world save*/datapacks` Remove the old version and replace it with the datapack with the new version. Make sure to also update your world to the minecraft version that's compatible with the datapack.
 
 
 ### How do I know if my datapack has been updated?
-The version number can be found on the config menu. Type `siscu:config` and check the last lines.
+The version number can be found on the config menu. Type `survivors_elegy:config` and check the [ABOUT] menu. Both datapack versions and resourcepack versions are going to show up. If it's still the same, do `/reload` and check again. If nothing chages, open an [issue](https://github.com/CiscuLog/Survivor-s-Elegy/issues) or request for help in the [discord server](https://discord.gg/AQBdJTr).
 
 
 ### How do I uninstall the Datapack without corrupting my world save?
@@ -26,20 +27,35 @@ Follow the instructions in the following link: [[LINK]](https://github.com/Ciscu
 
 ## Gameplay
 ### Why (generic question)?
-* Make sure the minecraft version you're playing in is compatible with the datapack. Some features might not exist yet or make you unable to join the world
+* Make sure the minecraft version you're playing in is compatible with the datapack. Some features might not exist yet or make you unable to join the world.
+
 
 ### Can I disable Withering/Phage/Rotting..?
-Yes, some mechanics can be disabled on the config menu. Type `siscu:config` and disable them on their respective menus. Features that can be disabled are the following:
+Yes, some mechanics can be disabled on the config menu. Type `survivors_elegy:config` and disable them on their respective menus. Features that can be disabled are the following:
 * Current Day Announcement
 * Last Death Message
 * Phage
 * Rotting
 * Withering
 
+
 ### Is there a way to unlock all recipes?
 Not the recipes shown on the crafting table, but you can unlock the advancement entries.
 
 Type `/advancement grant @s from minecraft:datapack_recipes/root`
+
+
+### I cannot get an advancement in the "Survivor's Elegy tab"!
+Don't worry, some invisible advancements only serve as connectors to organize the tab and can't be obtained.
+
+
+### Why are things blowing up around me?
+Those are probably creepers. The datapack changes their fuse, but some servers skip this new value and default it to 0, making them explode. This was supposedly fixed a few versions ago with the introduction of the `/random` command, but it keeps happening for some players somehow. If you find this issue, please report it in the [issue tracker](https://github.com/CiscuLog/Survivor-s-Elegy/issues) and specify on which game server are you running the game in.
+If you instead want a fix, switch to a vanilla server.
+
+
+### Why are there barrier blocks on the Wandering Trader's tent?
+Again? I thought of it to be fixed. If there aren't llamas on the pen or the wandering trader, wait around the tent for 30 seconds to see if this gets fixed. If it doesn't, report it on the [issue tracker](https://github.com/CiscuLog/Survivor-s-Elegy/issues).
 
 
 ### Why are copper armor textures broken?
@@ -49,9 +65,10 @@ The internal shader used to render the armor breaks when using other Shaders. Re
 ### Why are thrown copper trident textures broken?
 When using Optifine some textures might not get resolved correctly for the tridents. This isn't permanent and reloading the game should fix it.
 
+
 ## Compatibility
 ### Is the pack multiplayer friendly?
-It is. Any issues feel free to report them on the [issue tracker](https://github.com/CiscuLog/Survivor-s-Elegy/issues)
+It is. Every feature has been designed to work on both servers and singleplayer worlds. While any server host will do, it's greatly recommended to run this datapack in a vanilla server. Any issues feel free to report them on the [issue tracker](https://github.com/CiscuLog/Survivor-s-Elegy/issues).
 
 
 ### Is it compatible with CreepersCode/Terralith/Inferno..?
