@@ -49,13 +49,20 @@ Type `/advancement grant @s from minecraft:datapack_recipes/root`
 Don't worry, some invisible advancements only serve as connectors to organize the tab and can't be obtained.
 
 
+### (Item) is not working correctly!
+Some items get updated between versions and require certain situations to properly update. Try holding them on your mainhand or wearing them if they're an armor piece.
+
+
 ### Why are things blowing up around me?
 Those are probably creepers. The datapack changes their fuse, but some servers skip this new value and default it to 0, making them explode. This was supposedly fixed a few versions ago with the introduction of the `/random` command, but it keeps happening for some players somehow. If you find this issue, please report it in the [issue tracker](https://github.com/CiscuLog/Survivor-s-Elegy/issues) and specify on which game server are you running the game in.
+
 If you instead want a fix, switch to a vanilla server.
 
 
 ### Why are there barrier blocks on the Wandering Trader's tent?
-Again? I thought of it to be fixed. If there aren't llamas on the pen or the wandering trader, wait around the tent for 30 seconds to see if this gets fixed. If it doesn't, report it on the [issue tracker](https://github.com/CiscuLog/Survivor-s-Elegy/issues).
+Again? Wandering Trader tents, Witch Huts and Jungle Ruins use markers to summon entities, complete structures or insert loot in chests. The Wandering Trader tent uses some to avoid trees generating inside the structure using barriers, and clears them after.
+
+If there aren't llamas on the pen or the wandering trader, wait around the tent for 30 seconds to see if this gets fixed. If it doesn't, report it on the [issue tracker](https://github.com/CiscuLog/Survivor-s-Elegy/issues).
 
 
 ### Why are copper armor textures broken?
