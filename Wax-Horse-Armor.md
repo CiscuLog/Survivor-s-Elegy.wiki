@@ -6,4 +6,4 @@ Wax Horse Armor is a special type of armor that can be given to a horse to wear,
 Can be obtained by upgrading 1 golden horse armor with 2 honeycomb.
 
 ## Usage
-Aside from the protection, a horse that [zombifies](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage) whilst wearing this armor will remain zombie without being affected by [https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting](rotting).
+Aside from the protection, a horse that [zombifies](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage) whilst wearing this armor will remain zombie without being affected by [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting).
