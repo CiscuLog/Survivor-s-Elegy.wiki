@@ -12,6 +12,8 @@ On the Modrinth download the resourcepack is in the "Files" section of every ver
 ### Why is it not working when I type `survivors_elegy:config` or `siscu:config`?
 You need to have cheats enabled on your world (singleplayer) or OP permissions on a server.
 
+To enable them on already existing worlds, open to LAN with cheats on. After configuring the pack, you can disable cheats by leaving the world and entering again.
+
 
 ### How can I update between datapack versions?
 In `%appdata%/.minecraft/saves/*world save*/datapacks` Remove the old version and replace it with the datapack with the new version. Make sure to also update your world to the minecraft version that's compatible with the datapack.
