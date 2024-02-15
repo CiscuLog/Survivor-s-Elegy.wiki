@@ -14,14 +14,17 @@ Any entity struck with weak phage will turn into a zombie after 20 minutes of be
 Any entity struck with strong phage will turn into a zombie after 60 seconds of being infected.
 
 ## Curing
-Milk cannot be used to get rid of the Phage. Drinking milk will momentaneously clear the effect, but it will be reapplied short after. The countdown won't be affected by this either.
+Milk cannot be used to get rid of the Phage. Drinking milk will momentaneously clear the effect, just fot it to be reapplied shortly after. The countdown won't be affected by this either.
 
 Players can only stop their zombification process by eating a Golden or Enchanted Golden Apple while weakened.
 
 ## Zombifying differences
 ### Players
-An infected player will suffer a few changes after being zombified. His base melee damage will be set at 2.5, his base speed reduced by 30% and staying in light levels of 15 will burn the player. The player's gamemode will automatically be set to adventure, losing all ability to place and break blocks.
-After 1 minutes of being successfully zombified, the player will start getting constant damage, which won't stop until it's dead. 
+An infected player will suffer a few changes after being zombified. Their base melee damage will be set at 2.5 and base speed reduced by 30%. The player's gamemode will automatically be set to adventure, losing all ability to place and break blocks. Staying in light levels of 15 will burn the player unless it's wearing a helmet, which will decrease in durability for as long as it stays under said conditions.
+
+(Pre alpha 0.8.8) After 1 minutes of being successfully zombified, the player will start getting constant damage, which won't stop until it's dead. 
+
+(Post alpha 0.8.8) The player's max health will decrease every 1:30 minutes (by default) until it hits 8 HP (4 hearts). Zombie groans will be heard every time the decrease happens. This max health can be set to 0 in the config menu, in which case the player will die of zombification when its max HP reaches 0.
 
 If the death is caused by the zombification, a zombie will spawn in place of the player's death. The chat will display the death message "ENTITY succumbed to the Phage" or "ENTITY succumbed to the phage whilst fighting ATTACKER".
 
