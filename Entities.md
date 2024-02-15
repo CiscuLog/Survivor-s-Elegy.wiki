@@ -47,8 +47,12 @@ Piglin Skeletons can be found in the nether wearing piglin gear, and Villager Sk
 Nitwits no longer exist.
 
 Expert Cartographers will sell Dark Cave Explorer Maps. Master Armorers will sell [Chainmail Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Chainmail-Horse-Armor).
+
+Fletchers have been nerfed and will no longer trade emeralds for sticks. This can be toggled in the config menu.
+
+Librarians have been nerfed and no longer will trade mending books. This can be toggled in the config menu.
 ## Wandering Traders
-Will always sell [Enchanter Guides](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanter's-Guide). They will also announce their presence by playing a goat horn.
+Will always sell [Enchanter Guides](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanter's-Guide). They will also announce their presence by playing a goat horn (up to version alpha 0.8.7).
 
 When killed by day, they will drop an invisibility potion. When killed by night, they will drop an empty bottle.
 
