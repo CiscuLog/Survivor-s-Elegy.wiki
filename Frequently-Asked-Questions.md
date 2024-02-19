@@ -1,3 +1,8 @@
+## Menu
+* [Setup](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#setup)
+* [Gameplay](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#gameplay)
+* [Compatibility](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#compatibility)
+
 ## Setup
 ### How do I install the datapack?
 Follow the instructions in the following link: [[LINK]](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/HOW_TO_INSTALL.txt)
