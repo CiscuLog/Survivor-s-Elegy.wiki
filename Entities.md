@@ -1,6 +1,6 @@
 # Vanilla changes
 ## Blazes
-Will only spawn on [Metamorphic Caves](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Biomes#metamorphic-caves).
+Will now spawn on [Metamorphic Caves](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Biomes#metamorphic-caves) and nether fortresses.
 ## Creepers
 Will spawn with a configurable [random fuse time](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Creeper-Fuse-Time).
 ## Drowneds
@@ -24,7 +24,7 @@ Can spawn holding a wide variety of items and weapons. They will drop [Dry Rotte
 ## Iron Golems
 Walk nearly as fast as on land when underwater.
 ## Item Frames
-Will be invisible when displaying certain items.
+Will be invisible when displaying certain items (shields, hoglin heads, zoglin heads, [shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters) and [bee counters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Bee-Counter).
 ## Illagers
 Will hold torches on their offhands if the area they're in is dark enough.
 ## Pigs
@@ -46,7 +46,7 @@ Piglin Skeletons can be found in the nether wearing piglin gear, and Villager Sk
 ## Villagers
 Nitwits no longer exist.
 
-Expert Cartographers will sell Dark Cave Explorer Maps. Master Armorers will sell [Chainmail Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Chainmail-Horse-Armor).
+Expert Cartographers will sell Dark Cave Explorer Maps leading to Ancient Cities. Master Armorers will sell [Chainmail Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Chainmail-Horse-Armor).
 
 Fletchers have been nerfed and will no longer trade emeralds for sticks. This can be toggled in the config menu.
 
