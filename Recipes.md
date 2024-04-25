@@ -1,7 +1,6 @@
 # Vanilla Changes
 * Bamboo can be used in place of sticks on every vanilla recipe. The opposite is not the case.
 * Bundles can be crafted with rabbit hide and string.
-* Colored beds can be tinted to other colors.
 * Jack'o lanterns have a shapeless recipe.
 * Minecarts with chests have new crafting recipes.
 * Minecarts with furnaces have new crafting recipes.
