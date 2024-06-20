@@ -25,5 +25,5 @@ Zombie Horses will turn into skeleton horses. A zombie horse will not rot if the
 ### Zoglins
 Zoglins will just die when they rot completely, since there's no equivalent skeleton-like entity for them.
 
-## Zombified Wolves
+### Zombified Wolves
 Zombified Wolves will turn into Skeleton Wolves. Those will keep their owner and traits, and will only suffer a reskin. They won't burn on sunlight.
