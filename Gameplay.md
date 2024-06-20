@@ -17,12 +17,12 @@ Riding an empty boat with a banner on your mainhand will place it in the back se
 * Chiseled Bookshelves can be destroyed without silk touch
 * Mob Spawners drop 2-4 chains
 * Dragon Egg items display the dragon slayer when destroyed by pistons.
-### Astrolabes
-Spyglasses will show the angle of the player's head above the hotbar when looking through them.
-### Daylight sensor reading
-Holding a Daylight Sensor on your hand wil display the light level on the player's location above the hotbar.
+### Charge-vulnerable Netherite
+Netherite 's magnetism attracts electric discharges. Entities with netherite gear on them will receive twice the damage from electric discharges.
+
+If flying with an elytra and a netherite armor piece on, there's a chance for a lightning to strike down the player, closing the elytra in the process. The elytra can be opened right after.
 ### Allays and Note Blocks
-Interacting with a note block will display the sorrounding Allay's note block connections. This effect lasts 1 second.
+Interacting with a note block will display the surrounding Allay's note block connections. This effect lasts 1 second.
 ### Bell and Echo Shards
 Ringing a bell while holding an echo shard will grant the glowing effect for 5 seconds on entities up to 48 blocks from the player, as well as darkness for 7 seconds to all players up to 32 blocks from the player who rung the bell.
 ### Suspicious Blocks Creation
