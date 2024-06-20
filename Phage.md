@@ -44,6 +44,9 @@ Infected horses will turn into Zombie Horses. If the horse is wearing a Waxed Ho
 ### Hoglins
 Infected Hoglins turn into Zoglins.
 
+### Wolves
+Infected Wolves will turn into Zombified Wolves. The owner will be kept, they won't burn on sunlight, and the only discernible change is a reskin. However, they will eventually [rot](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) and turn into Skeleton Wolves.
+
 ### Allays
 Infected Allays will turn into Vexes.
 
