@@ -9,6 +9,8 @@ Can spawn wearing copper helmet and chestplates. Can also spawn holding tridents
 Baby Drowneds will hold big tridents unobtainable to the player.
 
 They will drop [Humid Rotten Flesh](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Drops) when killed.
+
+Unlike in Vanilla, Drowneds are now weak to the Impaling Enchantment.
 ## Endermen
 Can spawn already holding natural blocks from all three dimensions.
 ## Frogs
@@ -72,10 +74,7 @@ Will spawn holding a wide range of weapons, as well as shields.
 
 Baby zombies can spawn riding already existing [entities](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Datapack_Survivors_Elegy/data/siscu/tags/entity_types/zombie_rideable.json).
 
-Some new zombies have been added.
-* Infected zombies are 1% of the zombies that spawn on the surface of the overworld. Marked with a tipped arrow on their bodies, they can infect the player with [Phage](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage).
-* Lush Zombies represent 50% of the zombies spawned on lush caves. They are zombies covered in dreapleaves.
-* Amethyst Zombies represent 1% of the zombies spawned underground. Each attack of them will grant blindness to the player.
+Some [zombie variants](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Variants) have been added.
 ## Wither Skeletons
 Will spawn wearing golden gear.
 
