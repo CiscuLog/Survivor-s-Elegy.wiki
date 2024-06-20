@@ -17,6 +17,7 @@ Acting on the plant (right click) will retrieve some xp from the player and stor
 * If the player has between 10 and 30 xp levels, it will take the xp of 10xp levels worth.
 * If the player has between 1 and 10 xp levels, it will take the xp of 1xp level worth.
 * If the player has less than 1 xp level, the plantoid will take all of the player's xp.
+
 Attacking the plant (left click) will retrieve some xp from the plant and give it back to the player.
 * If the plantoid has more than 30 xp levels stored, it will give the player 30 xp levels worth of xp.
 * Otherwise, the plantoid will give the player all the xp remaining in the plantoid.
