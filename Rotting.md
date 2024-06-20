@@ -1,6 +1,6 @@
 Rotting is a natural process that all zombie-like entities experience. Those entities will rot over time, eventually turning into skeletons.The rotten skeleton will have the same equipment and traits from the previous entity, except from its UUID and other minor tags.
 
-Rotting entities include: drowneds, husks, zoglins, zombies, zombie horses, zombie villagers and zombified piglins.
+Rotting entities include: drowneds, husks, zoglins, zombies, zombie horses, zombie villagers, zombified piglins and zombified wolves.
 
 ## Rotting Time
 The default time for an entity to rot since spawn is 15 minutes minus a random amount between 0 and 10. This can be configured by accessing the config panel typing `/function siscu:config` or directly `/function siscu:rotting`
@@ -24,3 +24,6 @@ Zombie Horses will turn into skeleton horses. A zombie horse will not rot if the
 
 ### Zoglins
 Zoglins will just die when they rot completely, since there's no equivalent skeleton-like entity for them.
+
+## Zombified Wolves
+Zombified Wolves will turn into Skeleton Wolves. Those will keep their owner and traits, and will only suffer a reskin. They won't burn on sunlight.
