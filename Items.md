@@ -38,7 +38,7 @@
 * [Ravager Horn](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Ravager-Horn)
 * [Shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters)
 * [Withered Bones](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entities#wither-skeletons)
-* [Introductory Booklet](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Pamphlet)
+* [Introductory Booklet](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Survivor's-Elegy-Introductory-Booklet)
 
 # Administrator tools
 * [Config Book](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Config)
