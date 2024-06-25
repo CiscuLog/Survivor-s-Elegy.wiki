@@ -1,10 +1,14 @@
 # Vanilla changes
 ## Blazes
 Will now spawn on [Metamorphic Caves](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Biomes#metamorphic-caves) and nether fortresses.
+## Bogged
+Can be obtained from a [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) [bogged zombie](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Variants#bogged).
+
+Baby Bogged now exist. They either spawn on generation or from a [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) baby bogged zombie.
 ## Creepers
 Will spawn with a configurable [random fuse time](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Creeper-Fuse-Time).
 ## Drowneds
-Can spawn wearing copper helmet and chestplates. Can also spawn holding tridents and fishing rods.
+Can spawn wearing copper helmet and chestplates, some of them [charged](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear#electrical-discharges). Can also spawn holding tridents and fishing rods.
 
 Baby Drowneds will hold big tridents unobtainable to the player.
 
@@ -45,6 +49,12 @@ Will drop their heads when killed by a charged Creeper.
 Will spawn holding a wide range of weapons, as well as shields. Will only drop arrows if holding a bow.
 
 Piglin Skeletons can be found in the nether wearing piglin gear, and Villager Skeletons can spawn both on the overworld and rarely the nether.
+
+Baby Skeletons now exist. They either spawn on generation or from a [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) baby zombie.
+## Strays
+Can be obtained from a [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) [stray zombie](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Variants#stray).
+
+Baby Strays now exist. They either spawn on generation or from a [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) baby stray zombie.
 ## Villagers
 Nitwits no longer exist.
 
@@ -72,7 +82,7 @@ Playing goat horns will instantly anger wardens on a 100 block radius.
 ## Zombies
 Will spawn holding a wide range of weapons, as well as shields. 
 
-Baby zombies can spawn riding already existing [entities](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Datapack_Survivors_Elegy/data/siscu/tags/entity_types/zombie_rideable.json).
+Baby zombies can spawn riding already existing [entities](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Datapack_Survivors_Elegy/data/siscu/tags/entity_type/zombie_rideable.json).
 
 Some [zombie variants](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Variants) have been added.
 ## Wither Skeletons
@@ -88,3 +98,4 @@ Wither skeletons will drop withered bones instead of regular bones.
 
 # New entities
 ## [Fire Springs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fire-Springs)
+## [Sculk Plantoids](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Sculk-Plantoid)
