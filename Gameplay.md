@@ -16,9 +16,9 @@ Riding an empty boat with a banner on your mainhand will place it in the back se
 ### Tweaked block drops
 * Chiseled Bookshelves can be destroyed without silk touch
 * Mob Spawners drop 2-4 chains
-* Dragon Egg items display the dragon slayer when destroyed by pistons.
+* Dragon Egg items display the dragon slayer
 ### Charge-vulnerable Netherite
-Netherite 's magnetism attracts electric discharges. Entities with netherite gear on them will receive twice the damage from electric discharges.
+Netherite 's magnetism attracts electric [discharges](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear#electrical-discharges). Entities with netherite gear on them will receive twice the damage from electric discharges.
 
 If flying with an elytra and a netherite armor piece on, there's a chance for a lightning to strike down the player, closing the elytra in the process. The elytra can be opened right after.
 ### Allays and Note Blocks
@@ -27,3 +27,5 @@ Interacting with a note block will display the surrounding Allay's note block co
 Ringing a bell while holding an echo shard will grant the glowing effect for 5 seconds on entities up to 48 blocks from the player, as well as darkness for 7 seconds to all players up to 32 blocks from the player who rung the bell.
 ### Suspicious Blocks Creation
 Items can now be pushed into sand ang gravel to make suspicious blocks. For that, place an item frame on the side of the block you want to insert the item in. Place the item on the frame. Place a button on the same block side and push it. The button and item frame will be consumed, and the block will turn into a suspicious block. The items can only be retrieved by brushing them out, and can be easily destroyed by not handling the block correctly.
+### Shield Explosion Nerf
+Shields now protect 70% of the explosion damage, instead of 100%. This includes tnt, ghast and blaze fireballs, fireworks, etc. The shield still gets damaged as it absorbed all of the damage.
