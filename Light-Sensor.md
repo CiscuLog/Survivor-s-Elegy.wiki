@@ -10,3 +10,8 @@ Holding it on the player's weapon slot will update the item texture with a numer
 Using the item (right click) will switch the device to night mode, and will display the darkness level instead. This effectively means reversing the scale displayed, 0 for light level 15 and 15 for light level 0.
 
 On light mode the quartz will be white and the numbers red. On night mode both quartz and numbers will be blue.
+
+### Item Frames
+A light sensor can be put on an item frame and it will show the light level at their location.
+
+Light Sensors on item frames update every second, making them less accurate than handheld sensors which update 20 times per second.
