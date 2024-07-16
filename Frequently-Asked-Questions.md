@@ -47,9 +47,10 @@ Yes, some mechanics can be disabled on the config menu. Type `survivors_elegy:co
 
 
 ### Is there a way to unlock all recipes?
-Not the recipes shown on the crafting table, but you can unlock the advancement entries.
+(Pre mc 1.21) Not the recipes shown on the crafting table, but you can unlock the advancement entries.
+Type the command `/advancement grant @s from minecraft:datapack_recipes/root`
 
-Type `/advancement grant @s from minecraft:datapack_recipes/root`
+(Post 1.21) As you would unlock all recipes, use the command `/recipe give @s *`
 
 
 ### I cannot get an advancement in the "Survivor's Elegy tab"!
@@ -57,8 +58,9 @@ Don't worry, some invisible advancements only serve as connectors to organize th
 
 
 ### (Item) is not working correctly!
-Some items get updated between versions and require certain situations to properly update. Try holding them on your mainhand or wearing them if they're an armor piece.
+Some items get updated between versions and require certain situations to properly update. Try holding them on your mainhand, clicking them in the inventory or wearing them if they're an armor piece.
 
+(Warning, items from minecraft versions previous to 1.20 might not get updated correctly at all)
 
 ### Why are things blowing up around me?
 Those are probably creepers. The datapack changes their fuse, but some servers skip this new value and default it to 0, making them explode. This was supposedly fixed a few versions ago with the introduction of the `/random` command, but it keeps happening for some players somehow. If you find this issue, please report it in the [issue tracker](https://github.com/CiscuLog/Survivor-s-Elegy/issues) and specify on which game server are you running the game in.
@@ -72,12 +74,18 @@ Again? Wandering Trader tents, Witch Huts and Jungle Ruins use markers to summon
 If there aren't llamas on the pen or the wandering trader, wait around the tent for 30 seconds to see if this gets fixed. If it doesn't, report it on the [issue tracker](https://github.com/CiscuLog/Survivor-s-Elegy/issues).
 
 
-### Why are copper armor textures broken?
-The internal shader used to render the armor breaks when using other Shaders. Remove your Shaders.
+### Why are copper armor textures broken? Why are custom horse armor textures broken?
+The internal shader used to render both armor types breaks when using other Shaders. There are 3 ways to approach this.
+1. Remove all leather armor textures in `assets/minecraft/textures/models` or all leather horse armors in `assets/minecraft/textures/entity/horse/armor`.
+2. Remove your shaders
+3. Find a shader that doesn't mess with the vanilla one
+
 
 
 ### Why are thrown copper trident textures broken?
 When using Optifine some textures might not get resolved correctly for the tridents. This isn't permanent and reloading the game should fix it.
+
+If it's caused by shaders which break the trident model entirely, remove the file `assets/minecraft/optifine/cem/trident.json`
 
 
 ## Compatibility
@@ -88,4 +96,4 @@ It is. Every feature has been designed to work on both servers and singleplayer 
 ### Is it compatible with CreepersCode/Terralith/Inferno..?
 This datapack has been designed as a standalone product without regards for other datapacks. Some features might clash, so approach with caution.
 
-For now: fully compatible with Terralith if it only modifies overworld worldgen. Partially compatible with TCC. Incompatible with Inferno, unless you manually remove the worldgen files of one of the datapacks.
+For now: fully compatible with Terralith if it only modifies overworld worldgen. Partially compatible with TCC, due to conflicting gameplay. Incompatible with Inferno, unless you manually remove the worldgen files of one of the datapacks.
