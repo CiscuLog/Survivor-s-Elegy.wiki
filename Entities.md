@@ -3,7 +3,8 @@ A lot of entities have been tweaked in SE. Here's a list of most of the changes.
 Some entities now also change along time. You can check said progressions [here](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entity-Progression).
 
 # New entities
-### [Fire Springs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fire-Springs)Natural Hazards that generate in Metamorphic Caves.
+### [Fire Springs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fire-Springs)
+Natural Hazards that generate in Metamorphic Caves.
 ### [Sculk Plantoids](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Sculk-Plantoid)
 Plant-like entities, voraciously hungry for Xp.
 
