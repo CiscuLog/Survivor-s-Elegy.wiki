@@ -1,3 +1,12 @@
+A lot of entities have been tweaked in SE. Here's a list of most of the changes.
+
+Some entities now also change along time. You can check said progressions [here](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entity-Progression).
+
+# New entities
+### [Fire Springs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fire-Springs)Natural Hazards that generate in Metamorphic Caves.
+### [Sculk Plantoids](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Sculk-Plantoid)
+Plant-like entities, voraciously hungry for Xp.
+
 # Vanilla changes
 ## Blazes
 Will now spawn on [Metamorphic Caves](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Biomes#metamorphic-caves) and nether fortresses.
@@ -95,7 +104,3 @@ A reduced amount will be regular wither skeletons, equipped with gear from the o
 Rarely, they will spawn as illager wither skeletons.
 
 Wither skeletons will drop withered bones instead of regular bones.
-
-# New entities
-## [Fire Springs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fire-Springs)
-## [Sculk Plantoids](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Sculk-Plantoid)
