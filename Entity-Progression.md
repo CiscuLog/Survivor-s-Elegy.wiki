@@ -1,4 +1,6 @@
-In Survivor's Elegy, some entities have a distinct evolution depending on their kind. Here are some of them!
+In Survivor's Elegy, some entities have a distinct evolution depending on their kind. Those changes are influenced by natural processes like [Rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) and [Withering](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Withering), or forced conditions like [Zombification](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage).
+
+Here are some of them!
 
 ```mermaid
 graph LR;
@@ -25,7 +27,8 @@ end
 subgraph withered entities
 wskeleton[Wither Skeleton]; vwskeleton[Withered Illager Skeleton]; pwskeleton[Withered Piglin Skeleton]; wskwolf[Withered Skeleton Wolf];
 end
-human -- zombifies --> human_zombies -- rots to --> human_skeletons -- withers --> wskeleton;
+human -- zombifies --> human_zombies -- rots to --> human_skeletons;
+skeleton -- withers --> wskeleton; bogged -- withers --> wskeleton;
 illagers -- zombifies --> zillager -- rots to ---> skeleton_illager -- withers --> vwskeleton;
 zillager -- cures --> villager
 piglins -- zombifies --> ziglin -- rots to --> skeleton_piglin -- withers --> pwskeleton;
