@@ -26,7 +26,7 @@ subgraph withered entities
 wskeleton[Wither Skeleton]; vwskeleton[Withered Illager Skeleton]; pwskeleton[Withered Piglin Skeleton]; wskwolf[Withered Skeleton Wolf];
 end
 human -- zombifies --> human_zombies -- rots to --> human_skeletons -- withers --> wskeleton;
-illagers -- zombifies --> zillager -- rots to ---> skeleton_illager -- withers --> wvskeleton;
+illagers -- zombifies --> zillager -- rots to ---> skeleton_illager -- withers --> vwskeleton;
 zillager -- cures --> villager
 piglins -- zombifies --> ziglin -- rots to --> skeleton_piglin -- withers --> pwskeleton;
 hoglin -- zombifies --> zoglin --rots to --> death(death)
