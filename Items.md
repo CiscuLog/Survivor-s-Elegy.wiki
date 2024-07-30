@@ -1,4 +1,5 @@
 # Food
+* [Broth](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Broth-Cooking)
 * [Fried Eggs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fried-Eggs)
 * [Drowned and Husk Flesh](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Drops#rotten-flesh-variants)
 * [New Fish](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fishing)
@@ -22,6 +23,7 @@
 * [Witch Books](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Swamp-Huts)
 * [Enchanted Tablets](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanted-Tablets)
 * [Sculk Plantoid](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Sculk-Plantoid)
+* [Cinder Lamp](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Cinder-Lamp)
 
 # Weapons
 * [Combat Stick](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Combat-Stick)
@@ -39,6 +41,7 @@
 * [Shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters)
 * [Withered Bones](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entities#wither-skeletons)
 * [Introductory Booklet](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Survivor's-Elegy-Introductory-Booklet)
+* [Mirage on a Bottle](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Mirage-on-a-Bottle)
 
 # Administrator tools
 * [Config Book](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Config)
