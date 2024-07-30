@@ -22,4 +22,6 @@ Wearing [Stray Robes](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Stray-Ro
 
 ## Exceptions
 ### Skeletons
-Withered skeletons wont' die after being damaged by the withering. Instead, they'll turn into Wither Skeletons, keeping all their equipment and relevant data, except for their UUID and other minor tags.
+Withered skeletons wont' die after being damaged by the withering. Instead, they'll turn into Wither Skeletons, keeping all their equipment and relevant data, except for their UUID and other minor tags. This applies to the datapack's skeleton variants.
+### Skeleton WOlves
+Withered Skeleton Wolves will turn into Wither Skeleton Wolves. Those are bigger and stronger than regular wolves, with 60 HP and 7 attack damage.
