@@ -6,3 +6,4 @@ Standing around a Wandering Trader while holding an **Ominous Banner** will upda
 * Enchanted Crossbow: 5 to 10 emeralds
 * [Phage Arrow](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage-Arrow): 15 to 25 emeralds + 1 Ravager Horn
 * Totem of undying: 20 to 40 emeralds + 2 to 3 Ravager Horns
+* [Vex Lamp]((https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Cinder-Lamp): 10 emeralds
