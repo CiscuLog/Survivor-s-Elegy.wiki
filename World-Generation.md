@@ -13,3 +13,5 @@ All primary items and mobs from this vanilla structure have been relocated acros
 Survivor's Elegy makes his best effort to completely remove spawners from vanilla generation. This aims for balancing out the progression tree, removing xp farms from the equation. Currently the only vanilla spawners generating with the pack are magma cubes on bastions and silverfish on strongholds.
 ### Jungle Temple traps
 Jungle Temples now have tipped arrows with poison on the dispensers.
+### Silverfish Nests
+Silverfish are now more common, with infested stone appearing in small batches on every biome. Internally, it replaces the vanilla monster cages feature.
