@@ -1,4 +1,4 @@
-Bottled Mirages are decoration entities used to dd hovering intangible items in the world.
+Mirages are decoration entities used to add hovering intangible item displays in the world.
 
 ## Obtaining
 ### Crafting
