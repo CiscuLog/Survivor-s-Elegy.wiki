@@ -1,4 +1,5 @@
 ## Big Features
+* [Cauldron Broth Cooking](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Broth-Cooking)
 * [Creeper Fuse Time Randomiser](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Creeper-Fuse-Time)
 * [Clandestine Trading](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Clandestine-Market)
 * [Daytime Extender](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Daytime-Extender)
