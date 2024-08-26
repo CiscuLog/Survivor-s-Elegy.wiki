@@ -1,6 +1,12 @@
 ## Menu
 * [Setup](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#setup)
+    * [How to install the datapack](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#how-do-i-install-the-datapack)
+    * [Where to find the resourcepack](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#where-can-i-find-the-resourcepack)
+    * [Update between versions](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#how-can-i-update-between-datapack-versions)
+    * [How to uninstall the datapack](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#how-do-i-uninstall-the-datapack-without-corrupting-my-world-save)
 * [Gameplay](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#gameplay)
+    * [How to disable features](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#can-i-disable-witheringphagerotting)
+    * [Broken textures, shaders compatibility](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#why-are-copper-armor-textures-broken-why-are-custom-horse-armor-textures-broken)
 * [Compatibility](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#compatibility)
 
 ## Setup
