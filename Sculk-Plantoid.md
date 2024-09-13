@@ -24,6 +24,9 @@ Attacking the plant (left click) will retrieve some xp from the plant and give i
 
 If the Sculk Plantoid item disappears from the pot, the entity will die. The same will happen if the pot the plantoid is in disappears. When a plantoid entity dies, it will disappear and spat out all the contained xp on a single enormous xp orb. The plantoid item will always be returned.
 
+### Xp Bottling
+Acting on a plantoid while holding a glass bottle will take 7 xp of the plantoid and give the player a bottle o'Enchanting in exchange for the glass one. The bottles won't always have 7 xp in them, this is just an average, but it will always take 7 xp from the plantoid.
+
 ### Growth Stages
 An xp-fed plantoid will pass through 5 blooming stages, indicating the approximated amount of xp it has stored. There are a total of 5 different stages a plantoid can go through. A plantoid losing xp will go back on the blooming scale.
 
