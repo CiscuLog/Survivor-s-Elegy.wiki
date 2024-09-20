@@ -4,7 +4,7 @@ Cauldron Broth Cooking is a mechanic that allows creating custom foods with diff
 Broth is cooked in a Cauldron that has the cooking functionality enabled. This is done interacting with the cauldron while holding a [Ladle](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Ladle), which will be placed inside the cauldron to signify the feature is ready to be used.
 
 ## Cooking
-The Cauldron must always be interacted from the top in order to interact with the cooking mechanics. Interacting from the side or bottom will result into interacting with the cauldron using regular vanilla mechanics, messing up the broth inside it.
+The Cauldron must **always be interacted from the top** in order to interact with the cooking mechanics. Interacting from the side or bottom will result into interacting with the cauldron itself using regular vanilla mechanics, which might mess up the broth inside it.
 ### Water Level
 Water can be added to the cauldron either using regular vanilla means or through the top of the cauldron. A cooking cauldron can contain up to 3 water levels. The higher the water level, the more food it can be added to the broth.
 
@@ -26,7 +26,7 @@ Adding ingredients to the broth or filling up the cauldron will half the cauldro
 ### Ingredients
 Adding an ingredient to the broth will add the item's food properties of satiation and saturation to the cauldron. Any secondary effect from the ingredient will not be added to the broth. A cauldron is only able to hold a total of 14 satiation and 25 saturation points per water level.
 
-Adding an ingredient to the cauldron will tint the water in it with a brownish color. When the broth is ready, the broth will have a vivid orange color.
+Adding an ingredient to the cauldron will tint the water with a brownish color. When the broth is ready, the broth will have a vivid orange color.
 
 Adding an ingredient will also half the broth temperature.
 
@@ -44,4 +44,4 @@ A cauldron that has a potion effect will display generic potion particles emanat
 
 Adding a milk bucket to the broth will clear it from the potion effects, and the broth level will increase. If the cauldron is full, the milk bucket won't be added.
 
-The scooped broth will not have the full potion effect, but the proportional division of the potion effect's duration in relation to the water level. For example: scooping a broth that contains a potion that lasts 3 minutes on a cauldron with 3 water levels will return a broth with a potion effect that lasts 01:00 minutes (03:00 / 3), and the cauldron will retain 02:00 minutes of potion effect (03:00 - 01:00). Re-filling the cauldron with water and scooping it again will return a broth with 00:40 minutes of potion effect (02:00 / 3), and the cauldron will retain 01:20 minutes of duration (02:00 - 00:40).
+The scooped broth will not have the full potion effect, but the proportional division of the potion effect's duration in relation to the water level. For example: scooping a broth that contains a potion that lasts 3:00 minutes on a cauldron with 3 water levels will return a broth with a potion effect that lasts 01:00 minutes (03:00 / 3), and the cauldron will retain 02:00 minutes of potion effect (03:00 - 01:00). Re-filling the cauldron with water and scooping it again will return a broth with 00:40 minutes of potion effect (02:00 / 3), and the cauldron will retain 01:20 minutes of duration (02:00 - 00:40).
