@@ -30,3 +30,5 @@ Ringing a bell while holding an echo shard will grant the glowing effect for 5 s
 Items can now be pushed into sand ang gravel to make suspicious blocks. For that, place an item frame on the side of the block you want to insert the item in. Place the item on the frame. Place a button on the same block side and push it. The button and item frame will be consumed, and the block will turn into a suspicious block. The items can only be retrieved by brushing them out, and can be easily destroyed by not handling the block correctly.
 ### Shield Explosion Nerf
 Shields now protect 70% of the explosion damage, instead of 100%. This includes tnt, ghast and blaze fireballs, fireworks, etc. The shield still gets damaged as it absorbed all of the damage.
+### Copper Beacon Base Blocks
+Copper Block variants can be used as the base of a Beacon pyramid. This is true for all stages of oxidation except for completely Oxidized Blocks
