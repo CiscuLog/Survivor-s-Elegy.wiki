@@ -1,4 +1,4 @@
-Item used to craft an Enchanting Table and an [Enchanted Saddle](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanted-Saddle).
+Item used to obtain enchantments in exchange for a few materials.
 
 ## Obtaining
 ### Trading
@@ -12,10 +12,12 @@ Chests on Mansions have a small chance of containing Guides.
 
 ## Use
 ### Crafting
-Replaces the book on the vanilla's Enchanting Table recipe.
-### Smithing
-It's used to upgrade a Saddle to an [Enchanted Saddle](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanted-Saddle).
+It can be used as the book of an Enchanting Table recipe.
+### Enchanting
+Encahnter Guides are enchanted books at its core. They can be used in an anvil to apply the held enchantment to an item. A guide will always spawn with the Catalyst enchantment applied.
+### Rerolling Enchantments
+The enchantment contained on the guide can be changed in exchange of a single xp level and a piece of lapislazuli. Using the item (Rclick) for a few seconds will perform a reroll, consuming both resources and changing the enchantment on the guide for another one.
 
-It's also used to craft Enchanted Golden Apples.
+Treasure enchantments can be obtained from rerolling.
 ## Chiseled Bookshelf
 Enchanter guides can be stored on Chiseled Bookshelves.
