@@ -11,7 +11,7 @@ Staying approximately 20 minutes in the nether will start giving the withering e
 Staying on dimensions other than the nether will cure the mob from withering, removing 3 minutes worth of illness by every minute it passes.
 
 ### Eating Warped Wart Food
-Eating [Warped Wart](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-wart), [Warped Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-stew) or [Warped Wart Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-wart-stew) will remove several minutes of withering to the player when eaten, the limit being at 20 extra minutes of withering immunity. Eating this kind of food food will also increase [warped food poisoning](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Warped-Food-Poisoning).
+Eating [Warped Wart](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-wart), Chrous Fruit, [Warped Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-stew) or [Warped Wart Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-wart-stew) will remove several minutes of withering to the player when eaten, the limit being at 20 extra minutes of withering immunity. Eating this kind of food food will also increase [warped food poisoning](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Warped-Food-Poisoning).
 
 ### Defeating Wither Skeletons
 Killing a Wither Skeleton will remove 1 minute worth of Withering. Killing the Wither Boss will remove 20 minutes. This can result in a maximum of 40 extra minutes of withering invulnerability.
