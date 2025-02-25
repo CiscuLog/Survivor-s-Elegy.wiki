@@ -15,6 +15,7 @@ Will now spawn on [Metamorphic Caves](https://github.com/CiscuLog/Survivor-s-Ele
 Can be obtained from a [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) [bogged zombie](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Variants#bogged).
 
 Baby Bogged now exist. They either spawn on generation or from a [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) baby bogged zombie.
+
 ## Creepers
 Will spawn with a configurable [random fuse time](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Creeper-Fuse-Time).
 ## Drowneds
@@ -43,6 +44,10 @@ Walk nearly as fast as on land when underwater.
 Will be invisible when displaying certain items (shields, hoglin heads, zoglin heads, [shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters) and [bee counters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Bee-Counter).
 ## Illagers
 Will hold torches on their offhands if the area they're in is dark enough.
+
+## Phantoms
+Phantoms will disappear after spawning if the nearest player has a cat or ocelot in a 32 block radius.
+
 ## Pigs
 Will give birth to a litter between 1 to 4 piglets.
 ## Piglins
@@ -67,6 +72,8 @@ Can be obtained from a [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wi
 Baby Strays now exist. They either spawn on generation or from a [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) baby stray zombie.
 ## Villagers
 Nitwits no longer exist.
+
+Novice Fishmongers can sell any [fish](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fishing#fish).
 
 Expert Cartographers will sell Dark Cave Explorer Maps leading to Ancient Cities. Master Armorers will sell [Chainmail Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Chainmail-Horse-Armor).
 
