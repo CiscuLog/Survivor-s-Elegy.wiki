@@ -32,6 +32,8 @@ Copper gear will oxidize over time when worn on the hand or any armor slot. Each
 
 Each item will check the oxidization levels of the rest of the armor items and the held item when trying to oxidize. If there are copper items with lower oxidization levels, it won't oxidize.
 
+Oxidation will be halted if the entity wearing the copper gear is standing in a honeycomb block. On the other hand, oxidation will be 5 times quicker if the entity wearing it is underwater or standing under rain.
+
 This feature is purely cosmetic, and doesn't change any significant characteristics of the item.
 
 ## Electrical Discharges
