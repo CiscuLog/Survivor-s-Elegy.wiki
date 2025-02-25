@@ -20,6 +20,7 @@ Dark fish with tiny barbels. Can be caught in the following biomes:
 * Savanna (all variants)
 * Badlands (all variants)
 * Jungle (all variants)
+* Pale Forest
 ### Tuna
 Can be caught in the following biomes:
 * Ocean (all variants)
@@ -42,6 +43,7 @@ Can be caught in the following biomes:
 * River
 * Jungle (all variants)
 * Dark Forest
+* Pale Forest
 ### Trout
 Can be caught in the following biomes:
 * River (all variants)
