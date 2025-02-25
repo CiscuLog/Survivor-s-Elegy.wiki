@@ -1,3 +1,5 @@
-This compass will always point the player to the nearest pillager outpost.
+This compass will point to the nearest pillager outpost or mansion.
 
-Dropped on death by patrolling patrol leader pillagers.
+## Obtaining
+### Mob loot
+Patrol Leader Pillagers will spawn holding a compass on their hand, which will be dropped on death.
