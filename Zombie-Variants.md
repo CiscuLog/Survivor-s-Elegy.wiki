@@ -16,12 +16,17 @@ Infected Zombies are the main source of [Phage](https://github.com/CiscuLog/Surv
 
 When slain will always drop a [Phage Arrow](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage-Arrow).
 
-Infected Zombies have a 1% chance of spawning above y=63.
+Infected Zombies have a 1% chance of spawning above y=63 and a 20% chance of spawning in Infected Cities.
 
 ### Citizen
-Citizen Zombies are well-dressed zombies and the main source of [Elegant Attire](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Elegant-Attire). When slain will drop their clothing pieces (50% chance for each piece). They have a 10% chance of also being Infected Zombies, as such able to inflict [Phage](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage#players).
+Citizen Zombies are well-dressed zombies and the main source of [Elegant Attire](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Elegant-Attire). When slain they can drop their clothing pieces. They have a 10% chance of also being Infected Zombies, as such able to inflict [Phage](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage#players).
 
-Citizen Zombies have a 1% chance of spawning above y=63.
+Citizen Zombies have a 1% chance of spawning above y=63, a 10% chance of spawning in [Infected Cities](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Infected-Cities), and a 50% chance of spawning on [Infected Citadels](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Infected-Cities#citadel).
+
+### Infested
+Found in Strongholds (5%) and [Infected Citie's](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Infected-Cities) sewers(20%).
+
+They will spawn with 4 minutes of the infested potion effect.
 
 ## Underground Variants
 ### Lush

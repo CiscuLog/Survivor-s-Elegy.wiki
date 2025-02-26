@@ -13,4 +13,4 @@ Eating a piece of Tofu will increase one's max health by 2 hearts (4 HP). This i
 
 This effect can be stacked by eating more tofu, with a maximum increase of 8 hearts (16 HP). Death will remove the boost.
 
-If a player eats tofu while being zombified, its max health will decrease with the zombification, regardless of the boost. When the tofu boost wears off, the player will lose 2 hearts as normal, decreasing their max health below the threshold intended by the zombification process. This can lead to instant death if the hp increase was big enough.
+If a player eats tofu while being [zombified](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage#players), its max health will decrease with the zombification, regardless of the boost. When the tofu boost wears off, the player will lose 2 hearts as normal, decreasing their max health below the threshold intended by the zombification process. This can lead to instant death if the hp increase was big enough.

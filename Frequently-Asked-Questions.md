@@ -31,7 +31,7 @@ In `%appdata%/.minecraft/saves/*world save*/datapacks` Remove the old version an
 
 
 ### How do I know if my datapack has been updated?
-The version number can be found on the config menu. Type `survivors_elegy:config` and check the [ABOUT] menu. Both datapack versions and resourcepack versions are going to show up. If it's still the same, do `/reload` and check again. If nothing chages, open an [issue](https://github.com/CiscuLog/Survivor-s-Elegy/issues) or request for help in the [discord server](https://discord.gg/AQBdJTr).
+The version number can be found on the config menu. Type `survivors_elegy:config` and check the [ABOUT] menu. Both datapack versions and resourcepack versions are going to show up. If it's still the same, do `/reload` and check again. If nothing changes, open an [issue](https://github.com/CiscuLog/Survivor-s-Elegy/issues) or request for help in the [discord server](https://discord.gg/AQBdJTr).
 
 
 ### How do I uninstall the Datapack without corrupting my world save?

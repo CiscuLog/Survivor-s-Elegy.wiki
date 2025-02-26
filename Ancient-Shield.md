@@ -19,9 +19,9 @@ An ancient shield can be repaired in an anvil using Copper Ingots or Prismarine 
 When a shield that has any level of oxidation collects 6 charges, it will spend them all to go back 1 level on the oxidization scale. Ancient shields won't oxidize, so this is a one-way process. 
 
 The minimum amount of successful blocks needed to de-oxidize a shield would be:
-* Oxidised to Weathered: 48
-* Weathered to Exposed: 96
-* Exposed to clean: 144
+* Oxidised to Weathered: 49
+* Weathered to Exposed: 98
+* Exposed to clean: 147
 
 ### Deflection
 When a shield has at least 1 charge, it can spend them to deflect arrows and tridents wherever the player is looking.

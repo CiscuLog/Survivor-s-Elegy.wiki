@@ -22,9 +22,7 @@ Players can only stop their zombification process by eating a Golden or Enchante
 ### Players
 An infected player will suffer a few changes after being zombified. Their base melee damage will be set at 2.5 and base speed reduced by 30%. The player's gamemode will automatically be set to adventure, losing all ability to place and break blocks. Staying in light levels of 15 will burn the player unless it's wearing a helmet, which will decrease in durability for as long as it stays under said conditions.
 
-(Pre alpha 0.8.8) After 1 minutes of being successfully zombified, the player will start getting constant damage, which won't stop until it's dead. 
-
-(Post alpha 0.8.8) The player's max health will decrease every 1:30 minutes (by default) until it hits 8 HP (4 hearts). Zombie groans will be heard every time the decrease happens. This max health can be set to 0 in the config menu, in which case the player will die of zombification when its max HP reaches 0.
+The player's max health will decrease every 1:30 minutes (by default) until it hits 8 HP (4 hearts). Zombie groans will be heard every time the decrease happens. This max health can be set to 0 in the config menu, in which case the player will die of zombification when its max HP reaches 0.
 
 If the death is caused by the zombification, a zombie will spawn in place of the player's death. The chat will display the death message "ENTITY succumbed to the Phage" or "ENTITY succumbed to the phage whilst fighting ATTACKER".
 

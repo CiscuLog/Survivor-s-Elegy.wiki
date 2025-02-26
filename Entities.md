@@ -27,11 +27,12 @@ They will drop [Humid Rotten Flesh](https://github.com/CiscuLog/Survivor-s-Elegy
 
 Unlike in Vanilla, Drowneds are now weak to the Impaling Enchantment.
 ## Endermen
-Can spawn already holding natural blocks from all three dimensions.
+Can spawn already holding natural blocks from all three dimensions. They will only hold blocks from the dimensions the nearest player has been to.
 ## Frogs
-Will also eat silverfish and endermites.
+Will also eat silverfish and endermites. They can drop [Frog Legs]
+(https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frog-Leg) on death.
 ## Guardians
-A blue [discharge](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear#electrical-discharges) will appear when a Guardian or Elder Guardian attacks a Player
+A blue [discharge](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear#electrical-discharges) will appear when a Guardian or Elder Guardian attacks a Player.
 ## Hoglins
 A Hoglin killed by a charged creeper will drop their head.
 
@@ -41,7 +42,7 @@ Can spawn holding a wide variety of items and weapons. They will drop [Dry Rotte
 ## Iron Golems
 Walk nearly as fast as on land when underwater.
 ## Item Frames
-Will be invisible when displaying certain items (shields, hoglin heads, zoglin heads, [shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters) and [bee counters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Bee-Counter).
+Will be invisible when displaying certain items (shields, hoglin heads, zoglin heads, [shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters) and [bee counters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Bee-Counter)).
 ## Illagers
 Will hold torches on their offhands if the area they're in is dark enough.
 
