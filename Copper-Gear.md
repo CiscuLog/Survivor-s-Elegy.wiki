@@ -1,15 +1,5 @@
 Copper tools and armor can be crafted like you would with any other tool material, but using copper ingots.
 
-![Hahaha](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Texturepack_Survivors_Elegy/assets/siscu_se/textures/font/recipes/crafting_copper_axe.png)
-![](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Texturepack_Survivors_Elegy/assets/siscu_se/textures/font/recipes/crafting_copper_sword.png)
-![](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Texturepack_Survivors_Elegy/assets/siscu_se/textures/font/recipes/crafting_copper_shovel.png)
-![](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Texturepack_Survivors_Elegy/assets/siscu_se/textures/font/recipes/crafting_copper_pickaxe.png)
-
-![](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Texturepack_Survivors_Elegy/assets/siscu_se/textures/font/recipes/crafting_copper_helmet.png)
-![](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Texturepack_Survivors_Elegy/assets/siscu_se/textures/font/recipes/crafting_copper_chestplate.png)
-![](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Texturepack_Survivors_Elegy/assets/siscu_se/textures/font/recipes/crafting_copper_leggings.png)
-![](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Texturepack_Survivors_Elegy/assets/siscu_se/textures/font/recipes/crafting_copper_boots.png)
-
 ## Tool Strength
 Copper tools have a mining speed that places them between Stone tools and Iron tools. 
 
@@ -32,7 +22,7 @@ Copper gear will oxidize over time when worn on the hand or any armor slot. Each
 
 Each item will check the oxidization levels of the rest of the armor items and the held item when trying to oxidize. If there are copper items with lower oxidization levels, it won't oxidize.
 
-Oxidation will be halted if the entity wearing the copper gear is standing in a honeycomb block. On the other hand, oxidation will be 5 times quicker if the entity wearing it is underwater or standing under rain.
+Oxidation will be halted if the entity wearing the copper gear is standing on a honeycomb block. On the other hand, oxidation will be 5 times faster if the entity wearing it is underwater or standing in rain.
 
 This feature is purely cosmetic, and doesn't change any significant characteristics of the item.
 
