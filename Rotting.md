@@ -5,6 +5,8 @@ Rotting entities include: drowneds, husks, zoglins, zombies, zombie horses, zomb
 ## Rotting Time
 The default time for an entity to rot since spawn is 15 minutes minus a random amount between 0 and 10. This can be configured by accessing the config panel typing `/function siscu:config` or directly `/function siscu:rotting`
 
+Rotting is halted while the entity is standing on a honeycomb block.
+
 ## Rotting differences
 Not all entities that rot will turn into normal skeletons. Only Drowneds and Zombies will turn into regular skeletons, while other entities will be treated differently.
 

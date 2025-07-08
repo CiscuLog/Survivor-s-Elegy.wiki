@@ -7,15 +7,14 @@
 * [New Fish](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fishing)
 * [Crimson Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#crimson-stew)
 * [Warped Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-stew)
-* [Warped Wart](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-wart)
-* [Warped Wart Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-wart-stew)
+* [Warped Gall](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-gall)
 
 # Tools
 * [Copper Tools](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear)
 * [Bee Counter](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Bee-Counter)
 * [Light Sensor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Light-Sensor)
 * [Dark Cave Explorer Map](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Dark-Cave-Explorer-Map)
-* [Enchanted Saddle](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/mount-Catalyst)
+* [Enchanted Saddle](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Mount-Catalyst)
 * [Patrol Leader Compass](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Patrol-Leader-Compass)
 * [Chainmail Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Chainmail-Horse-Armor)
 * [Copper Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Horse-Armor)
@@ -39,7 +38,7 @@
 
 # Misc
 * [Enchanter Book](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanter's-Guide)
-* [Shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters)
+* [Blinds](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Blinds)
 * [Withered Bones](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entities#wither-skeletons)
 * [Introductory Booklet](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Survivor's-Elegy-Introductory-Booklet)
 * [Mirage on a Bottle](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Mirage-on-a-Bottle)

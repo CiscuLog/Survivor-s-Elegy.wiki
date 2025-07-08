@@ -1,10 +1,9 @@
-Warped Wart Poisoning is a condition applied to a player that has eaten too much warped wart related food. It has the benefit of curing the player from the [Withering illness](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Withering)
+Warped Poisoning is a condition applied to a player that has eaten too much warped wart related food. It has the benefit of curing the player from the [Withering illness](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Withering)
 
 ## Poisoning progression
-For every warped wart food the player eats, their poisoning increases a number of points. This counter has no upper limit.
-* [Warped Wart](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-wart), +1p
+For every warped food the player eats, their poisoning increases a number of points. This counter has no upper limit.
+* [Warped Gall](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-gall), +7p
 * [Warped Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-stew), +5p
-* [Warped Wart Stew](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Food#warped-wart-stew), +9p
 
 * Chorus Fruit, +1p
 ## Effects

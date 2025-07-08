@@ -15,8 +15,9 @@
 ### Boats with Banners
 Riding an empty boat with a banner on your mainhand will place it in the back seat of the boat. Boats with banners can only carry 1 player.
 ### Tweaked block drops
+* Stripping wooden logs has a 10% chance of dropping sticks
+* Stripping pale oak logs have a 1% chance of dropping resin clumps
 * Chiseled Bookshelves can be destroyed without silk touch
-* Mob Spawners drop 2-4 chains
 * Dragon Egg items display the dragon slayer
 ### Charge-vulnerable Netherite
 Netherite 's magnetism attracts electric [discharges](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear#electrical-discharges). Entities with netherite gear on them will receive twice the damage from electric discharges.

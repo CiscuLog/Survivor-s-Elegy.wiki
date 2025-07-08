@@ -10,7 +10,7 @@ New entries on the advancement tab are discovered as the player progresses in th
 * Reworked Nether Fortresses
 * Infected Zombies and Phage
 * Jungle Ruins and Enchanted Tablets
-* Withering and Warped Wart
+* Withering and Warped Food
 * Piglin Gear
 * Witch Books
 * First world join effects

@@ -1,4 +1,4 @@
-The Mount Catalyst is an enchantment that can be applied to Saddles.
+Mount Catalyst is an enchantment that can be applied to Saddles.
 It will manifest the rider's active boot enchantments as if the mount were wearing them.
 
 ## Obtaining
