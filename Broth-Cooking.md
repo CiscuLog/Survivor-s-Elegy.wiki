@@ -38,7 +38,7 @@ Scoping using a bucket will take the entire cauldron's contents. The resulting f
 A broth can only be scooped if it has a minimum of satiation. Attempting to scoop a broth with near to zero benefits will not work.
 
 
-## ⚠ The features below are not available in v1.0.0, but will be added back in future versions ⚠
+## ⚠ The features below are not available since v1.0.0, but will be added back in future versions ⚠
 
 ### Potion Effects
 A potion effect can be diluted into the broth and pass its properties to the scooped item. For this he player must use a regular vanilla potion. A potion can only be added if there is already water in the cauldron, but is not full. Adding a potion to the cauldron will increase a single water level in the cauldron. A second potion effect cannot be added. 

@@ -1,11 +1,17 @@
+>  ⚠ This feature has been merged with the vanilla items added in Minecraft version 1.21.9
+
 Copper tools and armor can be crafted like you would with any other tool material, but using copper ingots.
 
 ## Tool Strength
+>  ⚠ Vanilla items added in Minecraft version 1.21.9 override the following behaviour
+
 Copper tools have a mining speed that places them between Stone tools and Iron tools. 
 
 Copper tools can be used to mine everything an iron tool would be capable of. However, Copper Pickaxes cannot mine diamond ore block variants.
 
 ## Durability
+>  ⚠ Vanilla items added in Minecraft version 1.21.9 override the following behaviour
+
 Copper tools have the strength of iron, but are significantly less durable. The durability values are the following:
 * Copper axe: 150
 * Copper Pickaxe: 150

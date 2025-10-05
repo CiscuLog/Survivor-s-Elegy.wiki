@@ -1,4 +1,4 @@
-Fishing in Survivor's Elegy depends on biomes.
+Fishing in Survivor's Elegy is biome-dependent. Fish can only be caught in Overworld biomes, therefore catching fish in the End or the Nether is not possible.
 # Fish
 ## Edible
 ### Fish
