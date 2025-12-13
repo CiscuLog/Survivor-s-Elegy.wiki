@@ -18,7 +18,6 @@
 * [Patrol Leader Compass](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Patrol-Leader-Compass)
 * [Chainmail Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Chainmail-Horse-Armor)
 * [Copper Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Horse-Armor)
-* [Netherite Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Netherite-Horse-Armor)
 * [Waxed Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Wax-Horse-Armor)
 * [Waxed Wolf Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Wax-Wolf-Armor)
 * [Witch Books](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Swamp-Huts)

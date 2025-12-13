@@ -1,3 +1,5 @@
+> This feature is prior to this same item being added in the vanilla game
+
 Sturdier Horse Armor, behaves like diamond horse armor except for an extra 10% of knockback resistance.
 Unlike all other netherite items, this armor will get destroyed by fire.
 # Obtaining

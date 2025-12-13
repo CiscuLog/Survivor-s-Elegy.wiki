@@ -51,6 +51,12 @@ Infected Allays will turn into Vexes.
 ### Rabbits
 Infected Rabbits will become aggressive and turn into Killer Rabbits.
 
+### Nautilus
+Infected Nautilus will turn into Zombified Nautilus. If a Nautilus is in a biome where a coral variant Zombified Nautilus can spawn, they will turn into that variant.
+
+### Camels
+Infected Camels will turn into Camel Husks.
+
 ### Other
 Any other entity will get damaged by the Phage and die. Pets and named entities will display the death message "ENTITY succumbed to the Phage" or "ENTITY succumbed to the phage whilst fighting ATTACKER".
 

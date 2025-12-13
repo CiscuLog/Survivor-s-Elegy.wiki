@@ -11,7 +11,7 @@ Rotting is halted while the entity is standing on a honeycomb block.
 Not all entities that rot will turn into normal skeletons. Only Drowneds and Zombies will turn into regular skeletons, while other entities will be treated differently.
 
 ### Husks
-Husks will turn into regular Skeletons with Husk robes. Those skeletons won't burn under sunlight.
+Husks will turn into Parched.
 
 ### Zombie Villagers
 Zombie Villagers will turn into regular skeletons with long, villager-like skulls. Since that skulls are worn by the skeleton and count as a hat, they won't burn under sunlight. There's an individual skull for each villager profession.
