@@ -29,8 +29,7 @@ Unlike in Vanilla, Drowneds are now weak to the Impaling Enchantment.
 ## Endermen
 Can spawn already holding natural blocks from all three dimensions. They will only hold blocks from the dimensions the nearest player has been to.
 ## Frogs
-Will also eat silverfish and endermites. They can drop [Frog Legs]
-(https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frog-Leg) on death.
+Will also eat silverfish and endermites. They can drop [Frog Legs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frog-Leg) on death.
 ## Guardians
 A blue [discharge](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear#electrical-discharges) will appear when a Guardian or Elder Guardian attacks a Player.
 ## Hoglins
