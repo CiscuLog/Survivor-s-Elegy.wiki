@@ -18,8 +18,7 @@ First roll:
 * 1 Enchanted Golden Apple (4.8%)
 
 Second roll:
-* 1 Name Tag (20%)
-* 1 Saddle (20%)
+* 1 [Combat Stick](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Combat-Stick) (20%)
 * 2-3 Nautilus Shell (20%)
 * 1 Diamond Horse Armor (20%)
 * 3-6 Golden Carrots (20%)

@@ -1,4 +1,6 @@
-Fishing in Survivor's Elegy is biome-dependent. Fish can only be caught in Overworld biomes, therefore catching fish in the End or the Nether is not possible.
+Fishing in Survivor's Elegy is biome-dependent. There are a total of 9 new fish that can be collected.
+
+The fishing system doesn't override any vanilla loot table. Instead, it just replaces fish catches with a new item. Because of that, the datapack is compatible with datapacks that do change loot tables, only acting when a non-custom fish item has been caught.
 # Fish
 ## Edible
 ### Fish

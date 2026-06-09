@@ -23,7 +23,7 @@ Attacking the plant (left click) will retrieve some xp from the plant and give i
 * If the plantoid has more than 30 xp levels stored, it will give the player 30 xp levels worth of xp.
 * Otherwise, the plantoid will give the player all the xp remaining in the plantoid.
 
-If the Sculk Plantoid item disappears from the pot, the entity will die. The same will happen if the pot the plantoid is in disappears. When a plantoid entity dies, it will disappear and spat out all the contained xp on a single enormous xp orb. The plantoid item will always be returned.
+If the Sculk Plantoid item disappears from the pot, the entity will die. The same will happen if the pot the plantoid is in disappears. When a plantoid dies, it will return all the contained xp contained on several xp orbs. The plantoid item will always be returned.
 
 ### Xp Bottling
 Acting on a plantoid while holding a glass bottle will take 7 xp of the plantoid and give the player a bottle o'Enchanting in exchange for the glass one. The bottles won't always have 7 xp in them, since the vanilla amount is random, but it will always take 7 xp from the plantoid.

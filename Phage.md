@@ -16,7 +16,9 @@ Any entity struck with strong phage will turn into a zombie after 60 seconds of 
 ## Curing
 Milk cannot be used to get rid of the Phage. Drinking milk will momentaneously clear the effect, just fot it to be reapplied shortly after. The countdown won't be affected by this either.
 
-Players can only stop their zombification process by eating a Golden or Enchanted Golden Apple while weakened.
+Players can only stop their zombification process by:
+- Eating a Golden or Enchanted Golden Apple while weakened.
+- Eating a [broth](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Broth-Cooking) that contains the Weakness and Absorption effects.
 
 ## Zombifying differences
 ### Players

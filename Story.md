@@ -16,7 +16,7 @@ New entries on the advancement tab are discovered as the player progresses in th
 * First world join effects
 
 ## Inspirations
-While the datapack we currently see today might not align with this story-centric intent, it has been adding features to start developing a lore guided adventure.
+While the datapack we currently see today might not manifest this story-centric intent, the features have been added to progress towards a lore guided adventure.
 
 It all started when Siscu played *Outer Wilds*, a game about space archaeology. While not described like that by anyone, this description is held by the fact that a central mechanic on said game is to discover remnants of information left centuries ago by an extinct civilization, piecing it all together and understanding a complex picture of what once happened in the solar system you inhabit. Outer Wilds does this without guiding you, letting the player explore at its own pace and letting their own interest guide them.
 

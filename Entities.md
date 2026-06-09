@@ -81,19 +81,17 @@ Fletchers have been nerfed and will no longer trade emeralds for sticks. This ca
 
 Librarians have been nerfed and no longer will trade mending books. This can be toggled in the config menu.
 ## Wandering Traders
-Will always sell [Enchanter Guides](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanter's-Guide). They will also announce their presence by playing a goat horn (up to version alpha 0.8.7).
-
-When killed by day, they will drop an invisibility potion. When killed by night, they will drop an empty bottle.
+Will always sell [Enchanter Guides](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanter's-Guide).
 
 They can spawn with one of the llamas unleashed. On other instances they will spawn not with two llamas, but with a charge animal and a pet instead.
 
 Holding an **Ominous Banner** near a Wandering Trader will enable the [Clandestine Market](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Clandestine-Market)
 ### Trader Llamas
-Will spawn chested and wearing different carpets.
+Can spawn chested and wearing different colored carpets.
 
-Sometimes one of the llamas following Wandering Traders will be unleashed, forming a caravan with the leashed llama.
+Sometimes one of the llamas following Wandering Traders spawn unleashed, forming a caravan with the leashed llama.
 ## Wardens
-Wardens will try to bury themselves and despawn when having low health.
+Wardens will try to bury themselves and despawn when on low health.
 
 Playing goat horns will instantly anger wardens on a 100 block radius.
 ## Zombies

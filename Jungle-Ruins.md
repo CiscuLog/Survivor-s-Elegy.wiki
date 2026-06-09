@@ -4,4 +4,4 @@ Lots of suspicious gravel can be found along the whole structure. They're a good
 
 The shapes of the ruins resemble the villages structure from before Minecraft version 1.14.0.
 
-![Houses](https://static.planetminecraft.com/files/image/minecraft/data-pack/2023/107/16845710-jungle-ruins_l.webp)
+![Houses](https://cdn.modrinth.com/data/vnA9NZjR/images/3402cb782b14c1f02eb9ab2d23f7af8ce466cbd1.png)
