@@ -10,11 +10,11 @@
 * [Compatibility](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#compatibility)
 
 ## Setup
-### 📥 How do I install the datapack? {#howto-install}
+### 📥 How do I install the datapack? <a name="howto-install"> </a>
 Follow the instructions in the following link: [[LINK]](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/HOW_TO_INSTALL.txt)
 
 
-### 🎨 Where can I find the resourcepack? {#resource-pack}
+### 🎨 Where can I find the resourcepack? <a name="resource-pack"> </a>
 On the Modrinth download the resourcepack is in the "Files" section of every version download page. Scroll down a bit and you'll find it.
 
 On the CurseForge download the resourcepack comes with the datapack download. Unzip the file.
@@ -26,7 +26,7 @@ You need to have cheats enabled on your world (singleplayer) or OP permissions o
 To enable them on already existing worlds, open to LAN with cheats on. After configuring the pack, you can disable cheats by leaving the world and entering again.
 
 
-### ⏫ How can I update between datapack versions? {#update}
+### ⏫ How can I update between datapack versions? <a name="update"> </a>
 In `%appdata%/.minecraft/saves/*world save*/datapacks` Remove the old version and replace it with the datapack with the new version. Make sure to also update your world to the minecraft version that's compatible with the datapack.
 
 
@@ -34,7 +34,7 @@ In `%appdata%/.minecraft/saves/*world save*/datapacks` Remove the old version an
 The version number can be found on the config menu. Type `survivors_elegy:config` and check the [ABOUT] menu. Both datapack versions and resourcepack versions are going to show up. If it's still the same, do `/reload` and check again. If nothing changes, open an [issue](https://github.com/CiscuLog/Survivor-s-Elegy/issues) or request for help in the [discord server](https://discord.gg/AQBdJTr).
 
 
-### 🗑 How do I uninstall the Datapack without corrupting my world save? {#uninstall}
+### 🗑 How do I uninstall the Datapack without corrupting my world save? <a name="uninstall"> </a>
 Follow the instructions in the following link: [[LINK]](https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/HOW_TO_UNINSTALL.txt)
 
 
@@ -43,7 +43,7 @@ Follow the instructions in the following link: [[LINK]](https://github.com/Ciscu
 * Make sure the minecraft version you're playing in is compatible with the datapack. Some features might not exist yet or make you unable to join the world.
 
 
-### ⚙ Can I disable Withering/Phage/Rotting..? {#disable-features}
+### ⚙ Can I disable Withering/Phage/Rotting..? <a name="disable-features"> </a>
 Yes, some mechanics can be disabled on the config menu. Type `survivors_elegy:config` and disable them on their respective menus. Features that can be disabled are the following:
 * Current Day Announcement
 * Last Death Message
@@ -74,7 +74,7 @@ Wandering Trader tents, Witch Huts and Jungle Ruins use markers to summon entiti
 
 If there aren't llamas on the pen or the wandering trader, wait around the tent for 30 seconds to see if this gets fixed. If it doesn't, report it on the [issue tracker](https://github.com/CiscuLog/Survivor-s-Elegy/issues).
 
-### 💫 Why are copper armor textures broken? Why are custom horse armor textures broken? {#shaders}
+### 💫 Why are copper armor textures broken? Why are custom horse armor textures broken? <a name="shaders"> </a>
 This was a common issue in versions before 1.20.5.
 The internal shader used to render both armor types broke when using other Shaders. There are 3 ways to approach this.
 1. Remove all leather armor textures in `assets/minecraft/textures/models` or all leather horse armors in `assets/minecraft/textures/entity/horse/armor`.
