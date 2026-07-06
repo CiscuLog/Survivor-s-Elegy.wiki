@@ -20,7 +20,7 @@ Riding an empty boat with a banner on your mainhand will place it in the back se
 * Chiseled Bookshelves can be destroyed without silk touch
 * Dragon Egg items display the dragon slayer
 ### Charge-vulnerable Netherite
-Netherite 's magnetism attracts electric [discharges](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear#electrical-discharges). Entities with netherite gear on them will receive twice the damage from electric discharges.
+Netherite 's magnetism attracts electric [discharges](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear#electrical-discharges). Entities with netherite gear on them will receive more damage from electric discharges.
 
 If flying with an elytra and a netherite armor piece on, there's a chance for a lightning to strike down the player, closing the elytra in the process. 
 This change becomes 100% when the player flies exactly at cloud level.
@@ -33,5 +33,7 @@ Ringing a bell while holding an echo shard will grant the glowing effect for 5 s
 Items can now be pushed into sand ang gravel to make suspicious blocks. For that, place an item frame on the side of the block you want to insert the item in. Place the item on the frame. Place a button on the same block side and push it. The button and item frame will be consumed, and the block will turn into a suspicious block. The items can only be retrieved by brushing them out, and can be easily destroyed by not handling the block correctly.
 ### Shield Explosion Nerf
 Shields now protect 70% of the explosion damage, instead of 100%. This includes tnt, ghast and blaze fireballs, fireworks, etc. The shield still gets damaged as if it had absorbed all of the damage.
+
+It can be turned on and off in the [Config Menu](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Config)
 ### Copper Beacon Base Blocks
 Copper Block variants can be used as the base of a Beacon pyramid. This is true for all stages of oxidation except for completely Oxidized Blocks, which won't count unless waxed.

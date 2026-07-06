@@ -1,20 +1,25 @@
 Phage is a status effect used for starting the zombifying process. Zombifying is a process that all mobs except zombies can go through. An infected mob will turn into a zombified entity after a set time of being applied the effect. If there's no zombified entity equivalent for said mob, it'll get damaged until they die.
 
-Phage replaces the unused vanilla Unluck status effect. Drinking milk will not get rid of the Phage, and the status effect will be reapplied showing the remaining time until zombification.
+Phage replaces the unused vanilla Unluck status effect.
 
 ## Infection
 When infected by the Phage, the effect duration will represent the remaining time until zombification.
 
 There are 2 current ways of getting infected with Phage.
-* Getting hit by an [Infected Zombie](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entities#zombies) (50% chance). It will inflict weak phage.
+* Getting hit by an [Infected Zombie](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entities#zombies) (50% chance on non-players, 100% on players). It will inflict weak phage.
 * Getting shot with a [Phage Arrow](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage-Arrow). It will inflict strong phage.
 ### Weak Phage
-Any entity struck with weak phage will turn into a zombie after 20 minutes of being infected.
+Any entity struck with weak phage will turn into a zombie after 20 minutes of being infected. Players that get struck with it have a buildup process that protects them from starting the zombification process until they've been hit with it several times. The remaining hits will be displayed to them above the hotbar, on hit.
 ### Strong Phage
 Any entity struck with strong phage will turn into a zombie after 60 seconds of being infected.
 
 ## Curing
-Milk cannot be used to get rid of the Phage. Drinking milk will momentaneously clear the effect, just fot it to be reapplied shortly after. The countdown won't be affected by this either.
+Milk cannot be used to get rid of the Phage. The countdown won't be affected by it.
+
+Players can reduce the phage buildup by eating golden food.
+- Golden Carrots will recover 2 points of buildup
+- Golden Apples will recover 4 points of buildup
+- Enchanted Golden Apples will reset the buildup process
 
 Players can only stop their zombification process by:
 - Eating a Golden or Enchanted Golden Apple while weakened.
@@ -22,16 +27,16 @@ Players can only stop their zombification process by:
 
 ## Zombifying differences
 ### Players
-An infected player will suffer a few changes after being zombified. Their base melee damage will be set at 2.5 and base speed reduced by 30%. The player's gamemode will automatically be set to adventure, losing all ability to place and break blocks. Staying in light levels of 15 will burn the player unless it's wearing a helmet, which will decrease in durability for as long as it stays under said conditions.
+An infected player will suffer a few changes after being zombified. Their base melee damage will be set at 2.5 and base speed reduced by 30%. Staying in light levels of 15 will burn the player unless it's wearing a helmet, which will decrease in durability for as long as it stays under said conditions.
 
-The player's max health will decrease every 1:30 minutes (by default) until it hits 8 HP (4 hearts). Zombie groans will be heard every time the decrease happens. This max health can be set to 0 in the config menu, in which case the player will die of zombification when its max HP reaches 0.
+Iron Golems will chase zombified players if they get close enough.
 
 If the death is caused by the zombification, a zombie will spawn in place of the player's death. The chat will display the death message "ENTITY succumbed to the Phage" or "ENTITY succumbed to the phage whilst fighting ATTACKER".
 
 Zombification and the zombie status can be stopped and cured by either dying or eating a golden apple while having the Weakness effect applied.
 
 ### Illagers
-Any zombified illager will turn into a zombie villager. Zombie villagers will keep all the relevant tags from the original villager.
+Any zombified illager will turn into a zombie villager. Zombie villagers will keep all the data from the original villager.
 
 Zombifiable illagers includes villagers, pillagers, vindicators, evokers and witches. A zombified illager that has no villager origins will turn into a regular villager if cured.
 

@@ -28,6 +28,10 @@ They will drop [Humid Rotten Flesh](https://github.com/CiscuLog/Survivor-s-Elegy
 Unlike in Vanilla, Drowneds are now weak to the Impaling Enchantment.
 ## Endermen
 Can spawn already holding natural blocks from all three dimensions. They will only hold blocks from the dimensions the nearest player has been to.
+
+## Evokers
+Will sometimes hold and use its totem of undying. Evokers spawned outside of mansions will only drop the totem 50% of the time
+
 ## Frogs
 Will also eat silverfish and endermites. They can drop [Frog Legs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frog-Leg) on death.
 ## Guardians
@@ -40,6 +44,8 @@ Hoglins will not zombify naturally outside the nether. Alternatively, they can b
 Can spawn holding a wide variety of items and weapons. They will drop [Dry Rotten Flesh](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Drops) when killed.
 ## Iron Golems
 Walk nearly as fast as on land when underwater.
+
+If they wander next to Armorer, Toolsmith or Weaponsmith villagers, they will be slowly repaired. They can only be healed if they're not angry.
 ## Item Frames
 Will be invisible when displaying certain items (shields, hoglin heads, zoglin heads, [shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters) and [bee counters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Bee-Counter)).
 ## Illagers

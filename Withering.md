@@ -21,7 +21,7 @@ Killing a Wither Skeleton will remove 1 minute worth of Withering. Killing the W
 Wearing [Stray Robes](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Stray-Robes) will halt the Withering progression when staying in the nether, consuming the armor's durability in exchange. Staying on dimensions other than the nether will resume the curing progress
 
 ## Exceptions
-### Skeletons
-Withered skeletons wont' die after being damaged by the withering. Instead, they'll turn into Wither Skeletons, keeping all their equipment and relevant data, except for their UUID and other minor tags. This applies to the datapack's skeleton variants.
+### Skeletons, Parched and Bogged
+Withered skeletons won't die after being damaged by the withering. Instead, they'll turn into Wither Skeletons, keeping all their data, except for their UUID and other conflicting tags. This applies to the datapack's skeleton variants as well.
 ### Skeleton Wolves, Cats, Chickens, Cows, Frogs and Pigs
 Withered Skeleton mobs will turn into their Wither Skeleton variants. Those are bigger and stronger than the normal mob, with 60 HP and 7 attack damage.

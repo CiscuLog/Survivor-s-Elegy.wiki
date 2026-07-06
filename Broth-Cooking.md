@@ -63,3 +63,14 @@ Stains don't effect the broth in any way, as they're just a cosmetic factor. The
 
 ### Special behaviors
 - Broths with both the Weakness and Absorption effects can be used to cure a player from [Phage](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage)
+
+## Breaking
+Breaking a broth cauldron will always drop the Ladle.
+
+If the cauldron has water in it, breaking it will interact with the block below:
+* Extinguishes Fire blocks
+* Extinguished Campfires and Soul Campfires
+* Turns lava into obsidian
+* Turns Lava Cauldrons into obsidian and drops the cauldron
+* Turns Magma Blocks into Netherrack
+* Breaks Torches
