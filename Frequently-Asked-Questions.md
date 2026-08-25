@@ -105,6 +105,6 @@ Most of these incompatibilities will result on a race condition, where only one 
 For example: 
 - **Terralith**: Fully compatible if it only modifies overworld worldgen. 
 - **Myriad/TCC**: Mostly compatible, contains conflicting gameplay. 
-- **Inferno**: Incompatible.
+- **Incendium**: Incompatible.
 
 Since SE 1.0.10 , the fishing system is also compatible with datapacks that change the vanilla fishing loot tables. SE's fishing module will disengage itself if it detects reeled fish items with custom data.
