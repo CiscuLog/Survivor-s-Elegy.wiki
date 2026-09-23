@@ -10,6 +10,7 @@ Baby drowneds with tridents won't drop their tridents on death.
 
 ## Usage
 ### Breaking
+> ## This feature is currently disabled
 A trident that reaches 0 durability will be destroyed and turn back to its lightning rod base form. Those rods can be upgraded back to a trident in a smithing table.
 
 A broken trident will keep all relevant attributes from the trident, such as enchantments and custom names. Placing the Lightning Rod as a block will clear all tags from the item.

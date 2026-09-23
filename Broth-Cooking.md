@@ -61,11 +61,13 @@ It has 3 stages, stains starting from the bottom of the cauldron until they over
 
 Stains don't effect the broth in any way, as they're just a cosmetic factor. They can be cleaned up using a **Wet Sponge** when the cauldron is empty. The last stage can be cleaned whenever.
 
+A **Debug Stick** can be used on the interaction to change the stain amount.
+
 ### Special behaviors
 - Broths with both the Weakness and Absorption effects can be used to cure a player from [Phage](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage)
 
 ## Breaking
-Breaking a broth cauldron will always drop the Ladle.
+Breaking a broth cauldron will make the broth disappear. It will always drop the Ladle.
 
 If the cauldron has water in it, breaking it will interact with the block below:
 * Extinguishes Fire blocks

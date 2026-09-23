@@ -3,6 +3,8 @@ The combat stick is an early-game weapon with fast cooldown, higher reach and lo
 ## Obtaining
 ### Mob Loot
 Entities holding Battle Sticks have a 8.5% chance of dropping the item they're holding.
+### Desert Wells
+A [desert well](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Desert-Well) has a 20% chance of dropping a combat stick.
 
 ## Durability
 Combat Sticks have a durability of 100. Bamboo Sticks have 200.

@@ -10,22 +10,25 @@ piglin[Piglin]; brute[Piglin Brute];
 end
 hoglin[Hoglin]; horse[Horse]; wolf[Wolf]; allay[Allay]; vex[Vex]; rabbit[Rabbit]; killer_rabbit[Killer Rabbit];
 subgraph illagers
-villager[Villager]; pillager[Illager]; evoker[Evoker]; trader[Wandering Trader]
+villager[Villager]; pillager[Illager]; evoker[Evoker]; trader[Wandering Trader]; witch[Witch]
+end
+subgraph generics
+cow[Cow];chicken[Chicken];pig[Pig];frog[Frog];wolf
 end
 subgraph zombies
 subgraph human_zombies
 zombie[Zombie]; drowned; husk
 end
-zillager[Zombified Illager];ziglin[Zombified Piglin];zoglin[Zoglin];zhorse[Zombified Horse]; zwolf[Zombified Wolf];
+zillager[Zombified Illager];ziglin[Zombified Piglin];zoglin[Zoglin];zhorse[Zombified Horse]; zgeneric[Zombified Variant]
 end
 subgraph skeletons
 subgraph human_skeletons
 skeleton[Skeleton]; stray[Stray]; bogged[Bogged]
 end
-skeleton_illager[Illager Skeleton]; skeleton_piglin[Piglin Skeleton];skhorse[Skeleton Horse]; skwolf[Skeleton Wolf]
+skeleton_illager[Illager Skeleton]; skeleton_piglin[Piglin Skeleton];skhorse[Skeleton Horse]; skgeneric[Skeleton Variant]
 end
 subgraph withered entities
-wskeleton[Wither Skeleton]; vwskeleton[Withered Illager Skeleton]; pwskeleton[Withered Piglin Skeleton]; wskwolf[Withered Skeleton Wolf];
+wskeleton[Wither Skeleton]; vwskeleton[Withered Illager Skeleton]; pwskeleton[Withered Piglin Skeleton]; wskgeneric[Withered Variant]
 end
 human -- zombifies --> human_zombies -- rots to --> human_skeletons;
 skeleton -- withers --> wskeleton; bogged -- withers --> wskeleton;
@@ -36,5 +39,6 @@ hoglin -- zombifies --> zoglin --rots to --> death(death)
 horse -- zombifies --> zhorse -- rots to --> skhorse
 allay -- zombifies --> vex
 rabbit -- zombifies --> killer_rabbit
-wolf -- zombifies --> zwolf -- rots to --> skwolf -- withers --> wskwolf
+generics-- zombifies --> zgeneric -- rots to --> skgeneric -- withers --> wskgeneric
+zgeneric -- cures --> wolf
 ```

@@ -47,7 +47,7 @@ Walk nearly as fast as on land when underwater.
 
 If they wander next to Armorer, Toolsmith or Weaponsmith villagers, they will be slowly repaired. They can only be healed if they're not angry.
 ## Item Frames
-Will be invisible when displaying certain items (shields, hoglin heads, zoglin heads, [shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters) and [bee counters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Bee-Counter)).
+Will be invisible when displaying certain items (hoglin heads, zoglin heads, [shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters) and [bee counters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Bee-Counter)).
 ## Illagers
 Will hold torches on their offhands if the area they're in is dark enough.
 

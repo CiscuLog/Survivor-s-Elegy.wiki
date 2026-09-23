@@ -15,8 +15,6 @@
 * [Cinder Lamp](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Cinder-Lamp)
 * [Copper Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Horse-Armor)
 * [Copper Tools](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear)
-* [Dark Cave Explorer Map](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Dark-Cave-Explorer-Map)
-* [Enchanted Saddle](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Mount-Catalyst)
 * [Enchanted Tablets](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanted-Tablets)
 * [Light Sensor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Light-Sensor)
 * [Patrol Leader Compass](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Patrol-Leader-Compass)
