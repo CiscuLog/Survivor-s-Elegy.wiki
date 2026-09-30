@@ -22,3 +22,6 @@ Second roll:
 * 2-3 Nautilus Shell (20%)
 * 1 Diamond Horse Armor (20%)
 * 3-6 Golden Carrots (20%)
+
+## Advancements
+"Wising Well" will be granted for throwing a gold ingot in an active well

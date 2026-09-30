@@ -11,3 +11,7 @@ Fire springs emit a different amount of particles during his lifetime. Since the
 Breaking the block directly below the fire spring will cause an incandescent explosion, dying on the process and damaging its surroundings. Getting killed by the explosion will show the message "Player was blown up by Incandescent Matter"
 ## Natural Death
 At approximately 300 seconds the fire spring will burst, summoning from 0-5 small fire charges, as well as a 10% chance of spawning a blaze on the spot.
+
+
+## Advancements
+The advancement "Hot Spot" is granted for blowing up a fire spring

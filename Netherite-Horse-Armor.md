@@ -1,4 +1,6 @@
-> This feature is prior to this same item being added in the vanilla game
+> This is a legacy feature
+>
+> It was removed in Survivor's Elegy v1.0.8 due to the same item being added in the vanilla game
 
 Sturdier Horse Armor, behaves like diamond horse armor except for an extra 10% of knockback resistance.
 Unlike all other netherite items, this armor will get destroyed by fire.

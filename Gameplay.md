@@ -1,7 +1,6 @@
 ## Big Features
 * [Cauldron Broth Cooking](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Broth-Cooking)
 * [Creeper Fuse Time Randomiser](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Creeper-Fuse-Time)
-* [Clandestine Trading](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Clandestine-Market)
 * [Daytime Extender](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Daytime-Extender)
 * [Fishing](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fishing)
 * [Stealth Sneaking](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Stealth-Sneaking)
@@ -25,8 +24,8 @@ Netherite 's magnetism attracts electric [discharges](https://github.com/CiscuLo
 If flying with an elytra and a netherite armor piece on, there's a chance for a lightning to strike down the player, closing the elytra in the process. 
 This change becomes 100% when the player flies exactly at cloud level.
 The elytra can be opened right after.
-### Allays and Note Blocks
-Interacting with a note block will display the surrounding Allay's note block connections. This effect lasts 1 second.
+### Allay Binding
+Allays holding books containing Curse of Vanishing will get absorbed into the book. The book's name will be changed to "Bound Spirit", and gain the ability to deploy the Allay on command. Deploying the Allay will turn the book back to its original form.
 ### Bell and Echo Shards
 Ringing a bell while holding an echo shard will grant the glowing effect for 5 seconds on entities up to 48 blocks from the player, as well as darkness for 7 seconds to all players up to 32 blocks from the player who rung the bell.
 ### Suspicious Blocks Creation

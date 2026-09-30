@@ -29,3 +29,6 @@ The default suit dyes in decimal RGB are the following:
 
 ### Sun Protection
 For a [zombified](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage) player, a hat can be used to protect from the sun's burning effects. Unlike other helmets, it won't decrease its durability.
+
+## Advancements
+The advancement "Elegant" will be granted to a player that puts on a Suit

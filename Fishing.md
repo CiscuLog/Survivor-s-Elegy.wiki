@@ -17,3 +17,7 @@ Tropical Fish | No | Lukewarm Ocecan<br>Warm Ocean<br>Lush Caves
 Trout | Yes | River<br>Plains<br>Peaks<br>Meadow<br>Grove<br>Snowy Slopes<br>Windswept Hills<br>Forest<br>Taiga<br>Ice Spikes<br>Lush Caves
 Tuna | Yes | Ocean<br>Cold Ocean<br>Frozen Ocean
 Turbot | Yes | Shallow Oceans<br>Cold Oceans<br>Beach<br>Stony Shore<br>Dripstone Caves<br>Deep Dark
+
+
+## Advancements
+The advancement "Fishmonger" is granted for getting all the fish items

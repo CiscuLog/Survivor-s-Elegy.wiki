@@ -12,7 +12,6 @@
 # Tools
 * [Bee Counter](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Bee-Counter)
 * [Chainmail Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Chainmail-Horse-Armor)
-* [Cinder Lamp](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Cinder-Lamp)
 * [Copper Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Horse-Armor)
 * [Copper Tools](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear)
 * [Enchanted Tablets](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanted-Tablets)

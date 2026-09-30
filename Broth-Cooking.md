@@ -76,3 +76,17 @@ If the cauldron has water in it, breaking it will interact with the block below:
 * Turns Lava Cauldrons into obsidian and drops the cauldron
 * Turns Magma Blocks into Netherrack
 * Breaks Torches
+
+
+## Advancements
+The advancement "Cooking Pot" will be granted by placing down a Ladle or interacting with a Broth Cauldron
+
+The advancement "A Warm Meal" will be granted for scooping a broth serving
+
+The advancement "Witch!" will be granted for dilluting a potion in a broth
+
+The advancement "Escapism" will be granted for eating a broth with teleporting properties
+
+The advancement "Medicinal Stew" will be granted for being cured of Phage from a stew
+
+The advancement "Scrub Scrub Scrub" will be granted for cleaning a dirty cauldron using a wet sponge

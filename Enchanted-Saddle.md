@@ -1,3 +1,7 @@
+> This is a legacy item
+> 
+> It was removed in Survivor's Elegy v1.0.0 with the addition of the [Mount Catalyst enchantment](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Mount-Catalyst)
+
 The enchanted saddle is an item that can be equipped by horses, mules, donkeys, camels, pigs and striders. It will manifest the rider's active boot enchantments as if the horse were wearing them.
 
 ## Obtaining

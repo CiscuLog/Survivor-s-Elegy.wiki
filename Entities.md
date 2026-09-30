@@ -8,6 +8,12 @@ Natural Hazards that generate in Metamorphic Caves.
 ### [Sculk Plantoids](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Sculk-Plantoid)
 Plant-like entities, voraciously hungry for Xp.
 
+# Mob Categories
+## Spectral
+Formed by Allays, Vexes, Phantoms, Ghasts and Happy Ghasts.
+
+Hurting a Spectral with items enchanted with or containing Curse of Vanishing will deal 75% damage extra.
+
 # Vanilla changes
 ## Blazes
 Will now spawn on [Metamorphic Caves](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-Biomes#metamorphic-caves) and nether fortresses.
@@ -20,8 +26,6 @@ Baby Bogged now exist. They either spawn on generation or from a [rotting](https
 Will spawn with a configurable [random fuse time](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Creeper-Fuse-Time).
 ## Drowneds
 Can spawn wearing copper helmet and chestplates, some of them [charged](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear#electrical-discharges). Can also spawn holding tridents and fishing rods.
-
-Baby Drowneds will hold big tridents unobtainable to the player.
 
 They will drop [Humid Rotten Flesh](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Drops) when killed.
 
@@ -64,8 +68,6 @@ Piglins will not zombify naturally outside the nether. Alternatively, they can b
 Will Spawn using headgear and new unique axe designs.
 ## Pillager Patrol Leaders
 Will drop a [Patrol Leader Compass](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Patrol-Leader-Compass) when killed by a player.
-## Players
-Will drop their heads when killed by a charged Creeper.
 ## Skeletons
 Will spawn holding a wide range of weapons, as well as shields. Will only drop arrows if holding a bow.
 

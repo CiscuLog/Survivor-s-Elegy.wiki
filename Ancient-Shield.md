@@ -27,3 +27,9 @@ The minimum amount of successful blocks needed to de-oxidize a shield would be:
 When a shield has at least 1 charge, it can spend them to deflect arrows and tridents wherever the player is looking.
 
 To deflect a projectile, the player must be crouching while blocking. After a successful block, the projectile will be shot towards the direction the player is looking. A deflected projectile will have the power of a fully charged bow.
+
+
+## Advancements
+The advancement "Ricochet" will be granted to a player that kills an entity with a deflected projectile
+
+The advancement "Ancient Restoration" will be granted to a player that restores their shield to the unoxidised form

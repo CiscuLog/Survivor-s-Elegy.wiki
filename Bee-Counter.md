@@ -11,3 +11,6 @@ Placing a bee counter on an Item Frame will try to count the amount of Bees on t
 
 ### Smelting
 A Bee Counter will smelt into a Copper Ingot on a Furnace or a Blasting Furnace.
+
+## Advancements
+The advancement "Curious Bee" will be granted for placing a Bee Counter in an item frame

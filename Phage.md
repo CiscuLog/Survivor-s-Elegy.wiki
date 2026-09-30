@@ -31,8 +31,6 @@ An infected player will suffer a few changes after being zombified. Their base m
 
 Iron Golems will chase zombified players if they get close enough.
 
-If the death is caused by the zombification, a zombie will spawn in place of the player's death. The chat will display the death message "ENTITY succumbed to the Phage" or "ENTITY succumbed to the phage whilst fighting ATTACKER".
-
 Zombification and the zombie status can be stopped and cured by either dying or eating a golden apple while having the Weakness effect applied.
 
 ### Illagers

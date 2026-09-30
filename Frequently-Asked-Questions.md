@@ -6,7 +6,7 @@
     * [How to uninstall the datapack](#uninstall)
 * [Gameplay](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#gameplay)
     * [How to disable features](#disable-features)
-    * [Broken textures, shaders compatibility](#shaders)
+    * [Unlocking recipes](#unlock-recipes)
 * [Compatibility](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions#compatibility)
 
 ## Setup
@@ -15,13 +15,13 @@ Follow the instructions in the following link: [[LINK]](https://github.com/Ciscu
 
 
 ### 🎨 Where can I find the resourcepack? <a name="resource-pack"> </a>
-On the Modrinth download the resourcepack is in the "Files" section of every version download page. Scroll down a bit and you'll find it.
+On the Modrinth download the resourcepack is in the "Files" section of every version download page.
 
-On the CurseForge download the resourcepack comes with the datapack download. Unzip the file.
+On the CurseForge download (discontinued) the resourcepack comes with the datapack download. Unzip the file.
 
 
 ### ⛔ Why is it not working when I type `survivors_elegy:config` or `siscu:config`?
-You need to have cheats enabled on your world (singleplayer) or OP permissions on a server.
+You need to have cheats enabled on your world (singleplayer) or operator permissions on a server.
 
 To enable them on already existing worlds, open to LAN with cheats on. After configuring the pack, you can disable cheats by leaving the world and entering again.
 
@@ -47,46 +47,24 @@ Follow the instructions in the following link: [[LINK]](https://github.com/Ciscu
 Yes, some mechanics can be disabled on the config menu. Type `survivors_elegy:config` and disable them on their respective menus. Features that can be disabled are the following:
 * Current Day Announcement
 * Last Death Message
+* Fishing new items
 * Phage
 * Rotting
 * Withering
 
-
-### 🔓 Is there a way to unlock all recipes?
+### 🔓 Is there a way to unlock all recipes? <a name="unlock-recipes"> </a>
 As you would unlock all recipes, use the command `/recipe give @s *`.
 
 ### 😟 I cannot get an advancement in the "Survivor's Elegy tab"!
 Don't worry, some invisible advancements only serve as connectors to organize the tab and can't be obtained.
-
 
 ### 🔨 (Item) is not working correctly!
 Some items get updated between versions and require certain situations to properly update. Try holding them on your mainhand, clicking them in the inventory or wearing them if they're an armor piece.
 
 (Warning, items from minecraft versions previous to 1.20 might not get updated correctly at all)
 
-### 💥 Why are things blowing up around me?
-The datapack changes creeper fuse. Some servers don't store the new values and default it to 0, making them instantly explode. This was fixed with the introduction of the `/random` command, but it keeps happening for some players. If you find this issue, please report it in the [issue tracker](https://github.com/CiscuLog/Survivor-s-Elegy/issues) and specify on which server software are you running the world in.
 
-If you instead want a quick fix, switch to a vanilla server.
-
-### 🚫 Why are there barrier blocks on the Wandering Trader's tent?
-Wandering Trader tents, Witch Huts and Jungle Ruins use markers to summon entities, complete structures or insert loot in chests. The Wandering Trader tent used barriers to avoid trees generating inside the structure.
-
-If there aren't llamas on the pen or the wandering trader, wait around the tent for 30 seconds to see if this gets fixed. If it doesn't, report it on the [issue tracker](https://github.com/CiscuLog/Survivor-s-Elegy/issues).
-
-### 💫 Why are copper armor textures broken? Why are custom horse armor textures broken? <a name="shaders"> </a>
-This was a common issue in versions before 1.20.5.
-The internal shader used to render both armor types broke when using other Shaders. There are 3 ways to approach this.
-1. Remove all leather armor textures in `assets/minecraft/textures/models` or all leather horse armors in `assets/minecraft/textures/entity/horse/armor`.
-2. Remove your shaders
-3. Find a shader that doesn't mess with the vanilla one
-
-### 💫 Why are thrown copper trident textures broken?
-When using Optifine some textures might not get resolved correctly for the tridents. This isn't permanent and reloading the game should fix it.
-
-If it's caused by shaders which break the trident model entirely, remove the file `assets/minecraft/optifine/cem/trident.json`
-
-## Compatibility
+## Compatibility <a name="compatibility"> </a>
 ### 👪 Is the pack multiplayer friendly?
 Yes. Every feature has been designed to work on both servers and singleplayer worlds. While any server host will do, it's greatly recommended to run this datapack in a vanilla server. Feel free to report any issues on the [issue tracker](https://github.com/CiscuLog/Survivor-s-Elegy/issues).
 
@@ -98,13 +76,13 @@ This project will be incompatible with packs that intend to replace, modify or c
 - Nether dimension generation (noise settings and biomes).
 - Nether fortresses.
 - "Nether Complexes" structure set.
-- Loot tables for: Drowned, frog, hoglin, husk, parched, player, skeleton, stray, wither_skeleton or zoglin.
+- Loot tables for: Drowned, frog, hoglin, husk, parched, skeleton, stray, wither_skeleton or zoglin.
 
 Most of these incompatibilities will result on a race condition, where only one pack (the last one to be loaded) will claim ownership of the feature.
 
 For example: 
 - **Terralith**: Fully compatible if it only modifies overworld worldgen. 
-- **Myriad/TCC**: Mostly compatible, contains conflicting gameplay. 
+- **Myriad/TCC**: Compatible, could contain conflicting gameplay. 
 - **Incendium**: Incompatible.
 
 Since SE 1.0.10 , the fishing system is also compatible with datapacks that change the vanilla fishing loot tables. SE's fishing module will disengage itself if it detects reeled fish items with custom data.

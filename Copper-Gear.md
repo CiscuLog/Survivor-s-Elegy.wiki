@@ -23,3 +23,6 @@ The damage dealt to the entity depends on the gear the target is wearing. It wil
 * In any other case, a discharge will deal 3 HP of damage
 
 It doesn't matter how far the attacking entity is, the charge will always reach and damage it. For instance, being shot by a skeleton will shock the skeleton, not the arrow, and the same applies with ranged attacks like llama spit, fireballs, etc. When discharging, a trail of electric sparks and blue flame fire between the player and the attacker will visualize which entity has received the discharge.
+
+## Advancements
+"Shocking Encounter" will be granted for getting attacked while wearing a piece of charged copper armor

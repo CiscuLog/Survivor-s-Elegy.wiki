@@ -35,3 +35,11 @@ Each stage makes the central stem of the flower grow taller. Latter stages of bl
 
 ### Beetroot Shenanigans
 The base minecraft item for the Sculk Plantoid item is Beetroot. This means the player could craft a beetroot soup with a plantoid, or breed pigs with them. This would be a wasteful use of the item and is not recommended unless in dire situations.
+
+
+## Advancements
+"Echo Botanist" will be granted for getting a Sculk Plantoid
+
+"Redistribution" will be granted for using a glass bottle on a plantoid
+
+"Feeding the void" will be obtained for feeding a plantoid to its upper limit
