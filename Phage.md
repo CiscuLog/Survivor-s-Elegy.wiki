@@ -1,9 +1,9 @@
-Phage is a status effect used for starting the zombifying process. Zombifying is a process that all mobs except zombies can go through. An infected mob will turn into a zombified entity after a set time of being applied the effect. If there's no zombified entity equivalent for said mob, it'll get damaged until they die.
+Phage is an event that triggers the zombifying process. Zombifying is a process that all mobs except zombies can go through. An infected mob will turn into a zombified entity after a set time of being applied the effect. If there's no zombified entity equivalent for said mob, it'll get damaged until they die.
 
-Phage replaces the unused vanilla Unluck status effect.
+Phage is cosmetically signaled with the Unluck status effect.
 
 ## Infection
-When infected by the Phage, the effect duration will represent the remaining time until zombification.
+When infected by the Phage, the Unluck effect duration will represent the remaining time until zombification.
 
 There are 2 current ways of getting infected with Phage.
 * Getting hit by an [Infected Zombie](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entities#zombies) (50% chance on non-players, 100% on players). It will inflict weak phage.
@@ -14,7 +14,7 @@ Any entity struck with weak phage will turn into a zombie after 20 minutes of be
 Any entity struck with strong phage will turn into a zombie after 60 seconds of being infected.
 
 ## Curing
-Milk cannot be used to get rid of the Phage. The countdown won't be affected by it.
+Milk cannot be used to get rid of the Phage progression. The Unluck effect might be cleared, but the countdown won't be affected by it.
 
 Players can reduce the phage buildup by eating golden food.
 - Golden Carrots will recover 2 points of buildup

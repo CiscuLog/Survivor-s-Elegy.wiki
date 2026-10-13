@@ -93,7 +93,7 @@ Will always sell [Enchanter Guides](https://github.com/CiscuLog/Survivor-s-Elegy
 
 They can spawn with one of the llamas unleashed. On other instances they will spawn not with two llamas, but with a charge animal and a pet instead.
 
-Holding an **Ominous Banner** near a Wandering Trader will enable the [Clandestine Market](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Clandestine-Market)
+<!--Holding an **Ominous Banner** near a Wandering Trader will enable the [Clandestine Market](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Clandestine-Market)-->
 ### Trader Llamas
 Can spawn chested and wearing different colored carpets.
 

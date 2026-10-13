@@ -12,3 +12,4 @@ The enchantment will transfer the effect of the enchantments on the entity's rid
 * Protection
 * Fire Protection
 * Thorns. Recoil chance of 50%, always with the strength of Thorns II
+* Feather Falling. Always with the strength of Feather Falling III

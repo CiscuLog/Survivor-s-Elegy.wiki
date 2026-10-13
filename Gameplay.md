@@ -26,6 +26,8 @@ This change becomes 100% when the player flies exactly at cloud level.
 The elytra can be opened right after.
 ### Allay Binding
 Allays holding books containing Curse of Vanishing will get absorbed into the book. The book's name will be changed to "Bound Spirit", and gain the ability to deploy the Allay on command. Deploying the Allay will turn the book back to its original form.
+
+Bound allay books will raise its repair cost above the "too expensive" threshold. It will be reset after deploying the Allay.
 ### Bell and Echo Shards
 Ringing a bell while holding an echo shard will grant the glowing effect for 5 seconds on entities up to 48 blocks from the player, as well as darkness for 7 seconds to all players up to 32 blocks from the player who rung the bell.
 ### Suspicious Blocks Creation
