@@ -11,8 +11,11 @@
 * [Zombifying and Phage effect](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Phage)
 
 ## Small features
+### Visual effects
+* Players display end particle effects when appearing in the world, respawning and joining back
+* Players display end particle effects and sounds when travelling from and to the end dimension
 ### Boats with Banners
-Riding an empty boat with a banner on your mainhand will place it in the back seat of the boat. Boats with banners can only carry 1 player.
+Riding an empty boat with a banner on your mainhand will place it in the back seat of the boat. Boats with banners can only carry 1 player or mob. The banner will drop when breaking the boat.
 ### Tweaked block drops
 * Stripping wooden logs has a 10% chance of dropping sticks
 * Stripping pale oak logs have a 1% chance of dropping resin clumps
