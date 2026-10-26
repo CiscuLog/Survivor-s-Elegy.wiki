@@ -25,3 +25,6 @@ Wearing [Stray Robes](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Stray-Ro
 Withered skeletons won't die after being damaged by the withering. Instead, they'll turn into Wither Skeletons, keeping all their data, except for their UUID and other conflicting tags. This applies to the datapack's skeleton variants as well.
 ### Skeleton Wolves, Cats, Chickens, Cows, Frogs and Pigs
 Withered Skeleton mobs will turn into their Wither Skeleton variants. Those are bigger and stronger than the normal mob, with 60 HP and 7 attack damage.
+
+## Trivia
+The player will spawn with 10 minutes of extra withering protection on its first trip to the nether. If the player dies, this grace period will be revoked only if it does so after entering the nether.

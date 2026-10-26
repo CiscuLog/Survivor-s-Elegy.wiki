@@ -1,3 +1,5 @@
+<div style=" text-align = center;"><img src='https://github.com/CiscuLog/Survivor-s-Elegy/blob/main/Texturepack_Survivors_Elegy/assets/siscu_se/textures/item/summit/title.png' style = "image-rendering: pixelated; width: 300px;"></div>
+
 # About Survivor's Elegy
 Survivor's Elegy is a Minecraft Java datapack which adds a multitude of features to enhance the vanilla gameplay. It focuses on adding new systems, interconnecting them with vanilla mechanics and between themselves, adding small QOL features and, lastly, contextualising the world's features, systems and mechanics.
 
