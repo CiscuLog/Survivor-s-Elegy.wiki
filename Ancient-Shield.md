@@ -15,8 +15,10 @@ A shield has a max durability of 800.
 ### Repairing
 An ancient shield can be repaired in an anvil using Copper Ingots or Prismarine Shards.
 
-### De-oxidization
-When a shield that has any level of oxidation collects 6 charges, it will spend them all to go back 1 level on the oxidization scale. Ancient shields won't oxidize, so this is a one-way process. 
+### Oxidation
+A shield will passively oxidise like any copper item.
+
+When a shield that has any level of oxidation collects 6 charges, it will spend them all to go back 1 level on the oxidization scale.
 
 The minimum amount of successful blocks needed to de-oxidize a shield would be:
 * Oxidised to Weathered: 49

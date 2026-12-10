@@ -1,16 +1,19 @@
-Nether Wart generates near lava lakes on all nether biomes except soul sand valleys.
 
 # Withering Grounds
-The withered grounds is a biome only present on the nether. Its surface is based on Blackstone caves with streams of basalt covering the floor. Basalt trees with blackstone leaves and fruits of crying obsidian grow on the basalt streams. Gilded Blackstone is the main ore that can be found in this biome.
+The withered grounds is a biome only present on the nether. It's placed by the Withering Grounds structure, which turns all the solid blocks in its bounding box nto blackstone, basalt and hanging moss. It can generate in any biome.
 
-Only Wither Skeletons and Skeletons can spawn on this biome.
+Nether Gold Ore turns into Gilded Blackstone, and Nether Quartz Ore turns into Coal Blocks.
+
+Only Wither Skeletons and Skeletons can spawn in this biome. The structure has no spawn rules, just the biome. Because of that, withered grounds can infest structures without affecting the other structure mob spawning overrides.
 
 [Withering](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Withering) affects twice as fast in this biome.
 
 # Metamorphic Caves
-Metamorphic Caves is a biome only present on the nether. Its surface is based on rivers of lava surrounded by magma that cover roughly 50% of the biome. The rest of the surface is netherrack.
+Metamorphic Caves is a biome only present on the nether. It's placed by the Chimney structure, a tall magma pillar that generates in basalt deltas. The column contains 8 Ancient Debris blocks in its central chamber. The biome covers a 32x32 area around the chimney.
 
-Only Blazes can spawn in this biome, some of them which might turn into [fire springs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fire-Springs) on generation.
+Blazes and Magma Cubes can spawn in this biome, some of them which might turn into [fire springs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fire-Springs) on generation. The fog is a vibrant orange.
 
 ## Metamorphic Edges
-This sub biome will always generate between the main biome and basalt deltas. All characteristics of the Metamorphic Caves apply here, except the terrain is filled with basalt piles and the netherrack of the roof is replaced for basalt.
+This sub biome would generate between the metamorphic caves and basalt deltas, before version 1.1.4 which deleted SE's custom worldgen in favor of structure-placed biomes. However, it has not been removed to avoid worlds breaking. As such, worlds before the 1.1.4 update might still contain this biome.
+
+All characteristics of the Metamorphic Caves biome rules apply, but the fog has a tint between their two collindant biomes.

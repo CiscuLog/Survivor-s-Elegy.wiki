@@ -17,8 +17,10 @@ Eating [Warped Galls](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Nether-F
 Killing a Wither Skeleton will remove 1 minute worth of Withering. Killing the Wither Boss will remove 20 minutes. This can result in a maximum of 40 extra minutes of withering invulnerability.
 
 ## Prevention
-### Wearing Stray Robes
+### Stray Robes
 Wearing [Stray Robes](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Stray-Robes) will halt the Withering progression when staying in the nether, consuming the armor's durability in exchange. Staying on dimensions other than the nether will resume the curing progress
+### Gold and Netherite
+Wearing a Golden or Netherite Armor piece will slow the withering progress by 25% per piece, for a max of 80% reduction.
 
 ## Exceptions
 ### Skeletons, Parched and Bogged

@@ -17,7 +17,7 @@ cow[Cow];chicken[Chicken];pig[Pig];frog[Frog];wolf
 end
 subgraph zombies
 subgraph human_zombies
-zombie[Zombie]; drowned; husk
+zombie[Zombie]; drowned; husk; freeze
 end
 zillager[Zombified Illager];ziglin[Zombified Piglin];zoglin[Zoglin];zhorse[Zombified Horse]; zgeneric[Zombified Variant]
 end

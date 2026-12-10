@@ -89,16 +89,15 @@ The datapack will evolve alongside the game, never looking back on old versions.
 This datapack was originally designed as a standalone product without regards for other datapacks. It has slowly shifted towards compatibility with other projects following [**Smithed conventions**](https://docs.smithed.dev/conventions/), but some of the oldest features are invasive and claim ownership of several aspects of the game.
 
 This project will be incompatible with packs that intend to replace, modify or claim ownership of:
-- Nether dimension generation (noise settings and biomes).
 - Nether fortresses.
-- "Nether Complexes" structure set.
 - Loot tables for: Drowned, frog, hoglin, husk, parched, skeleton, stray, wither_skeleton or zoglin.
+
+Other minor but not integral features the datapack overrides are:
+- Mineshafts
+- Loot tables for: Chiseled Bookshelfs, Jungle temple dispensers
 
 Most of these incompatibilities will result on a race condition, where only one pack (the last one to be loaded) will claim ownership of the feature.
 
-For example: 
-- **Terralith**: Fully compatible if it only modifies overworld worldgen. 
-- **Myriad/TCC**: Compatible, could contain conflicting gameplay. 
-- **Incendium**: Incompatible.
-
 Since SE 1.0.10 , the fishing system is also compatible with datapacks that change the vanilla fishing loot tables. SE's fishing module will disengage itself if it detects reeled fish items with custom data.
+
+Since SE 1.1.4 , the nether worldgen overrides were removed to give way to nether worldgen datapack compatibility.
