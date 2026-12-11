@@ -2,7 +2,7 @@ A trident is a weapon used in both melee and ranged combat.
 
 ## Obtaining
 ### Upgrading
-A trident can be obtained by upgrading a Lightning Rod with a Heart of the Sea and a Copper Ingot.
+A trident can be obtained in the Smithing Table by upgrading any Lightning Rod with a Heart of the Sea and a Copper Ingot.
 ### Mob Loot
 Drowneds that spawn with a trident as their weapon will have a 8% chance of dropping it on death.
 

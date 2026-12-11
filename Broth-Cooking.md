@@ -69,13 +69,12 @@ A **Debug Stick** can be used on the interaction to change the stain amount.
 ## Breaking
 Breaking a broth cauldron will make the broth disappear. It will always drop the Ladle.
 
-If the cauldron has water in it, breaking it will interact with the block below:
-* Extinguishes Fire blocks
-* Extinguished Campfires and Soul Campfires
-* Turns lava into obsidian
-* Turns Lava Cauldrons into obsidian and drops the cauldron
-* Turns Magma Blocks into Netherrack
-* Breaks Torches
+If the cauldron has water in it, breaking it will interact with the block below by:
+* Extinguishing Fire blocks, Campfires and Soul Campfires
+* Turning lava into obsidian
+* Turning Lava Cauldrons into obsidian and dropping the cauldron
+* Turning Magma Blocks into Netherrack
+* Breaking Torches
 
 
 ## Advancements

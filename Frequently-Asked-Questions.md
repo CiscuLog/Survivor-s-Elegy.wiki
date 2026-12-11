@@ -100,4 +100,4 @@ Most of these incompatibilities will result on a race condition, where only one 
 
 Since SE 1.0.10 , the fishing system is also compatible with datapacks that change the vanilla fishing loot tables. SE's fishing module will disengage itself if it detects reeled fish items with custom data.
 
-Since SE 1.1.4 , the nether worldgen overrides were removed to give way to nether worldgen datapack compatibility.
+Since SE 1.1.4 , the nether worldgen overrides were removed to give way to broader nether worldgen datapack compatibility.

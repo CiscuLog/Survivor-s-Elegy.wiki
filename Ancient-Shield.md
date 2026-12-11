@@ -28,7 +28,7 @@ The minimum amount of successful blocks needed to de-oxidize a shield would be:
 ### Deflection
 When a shield has at least 1 charge, it can spend them to deflect arrows and tridents wherever the player is looking.
 
-To deflect a projectile, the player must be crouching while blocking. After a successful block, the projectile will be shot towards the direction the player is looking. A deflected projectile will have the power of a fully charged bow.
+To deflect a projectile, the player must be crouching while blocking. After a successful block, the projectile will be shot towards the direction the player is looking. A deflected projectile will have the power of a fully charged bow, and the new owner of the projectile will be the player who deflected it. The data components of the shield will also be remembered by the deflected projectile.
 
 
 ## Advancements

@@ -7,7 +7,7 @@ Check the sidebar to get all the information related to SE.
 
 Have any questions? Check the [**FAQ**](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frequently-Asked-Questions)
 # The Wiki
-This wiki is up-to date to the pack version 1.1.2
+The wiki is up-to date to the pack version 1.1.5
 
 # Download
 The official pack downloads are on Smithed and Modrinth. The pack can be downloaded as a plain datapack with a separate resourcepack or bundled with the resourcepack as a mod.

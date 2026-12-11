@@ -8,7 +8,7 @@ The default time for an entity to rot since spawn is 15 minutes minus a random a
 Rotting is halted while the entity is standing on a honeycomb block.
 
 ## Rotting differences
-Not all entities that rot will turn into normal skeletons. Only Drowneds and Zombies will turn into regular skeletons, while other entities will be treated differently.
+Not all entities that rot will turn into normal skeletons. Drowneds, Frostbites and Zombies will turn into regular skeletons, while other entities will be treated differently.
 
 ### Husks
 Husks will turn into Parched.

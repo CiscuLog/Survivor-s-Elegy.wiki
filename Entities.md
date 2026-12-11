@@ -38,6 +38,10 @@ Will sometimes hold and use its totem of undying. Evokers spawned outside of man
 
 ## Frogs
 Will also eat silverfish and endermites. They can drop [Frog Legs](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Frog-Leg) on death.
+
+## Frostbites
+Will [rot](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) into Skeletons
+
 ## Guardians
 A blue [discharge](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Copper-Gear#electrical-discharges) will appear when a Guardian or Elder Guardian attacks a Player.
 ## Hoglins
@@ -69,13 +73,13 @@ Will Spawn using headgear and new unique axe designs.
 ## Pillager Patrol Leaders
 Will drop a [Patrol Leader Compass](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Patrol-Leader-Compass) when killed by a player.
 ## Skeletons
-Will spawn holding a wide range of weapons, as well as shields. Will only drop arrows if holding a bow.
+Will spawn holding a wide range of weapons, as well as shields. Will only drop arrows if holding a bow. Skeletons can no longer turn into Strays by freezing
 
 Piglin Skeletons can be found in the nether wearing piglin gear, and Villager Skeletons can spawn both on the overworld and rarely the nether.
 
 Baby Skeletons now exist. They either spawn on generation or from a [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) baby zombie.
 ## Strays
-Can be obtained from a [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) [stray zombie](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Variants#stray).
+Can be obtained from a [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) [stray zombie](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Zombie-Variants#stray). Skeletons can no longer turn into Strays by freezing
 
 Baby Strays now exist. They either spawn on generation or from a [rotting](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Rotting) baby stray zombie.
 ## Villagers
