@@ -85,7 +85,7 @@ No. The datapack is always being developed in the latest released Minecraft vers
 
 The datapack will evolve alongside the game, never looking back on old versions.
 
-### 🤝 Is it compatible with Myriad/Terralith/Inferno..?
+### 🤝 Is it compatible with Myriad/Terralith/Incendium..?
 This datapack was originally designed as a standalone product without regards for other datapacks. It has slowly shifted towards compatibility with other projects following [**Smithed conventions**](https://docs.smithed.dev/conventions/), but some of the oldest features are invasive and claim ownership of several aspects of the game.
 
 This project will be incompatible with packs that intend to replace, modify or claim ownership of:

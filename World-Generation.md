@@ -16,4 +16,4 @@ Jungle Temples now have tipped arrows with poison on the dispensers.
 Silverfish are now more common, with infested stone appearing in small batches on every biome. Internally, it replaces the vanilla monster cages feature.
 
 ## Compatibility
-Survivor's Elegy has worldgen compatibility with Inferno, including some of Inferno's biomes as valid locations for structure placement and other mechanic checks.
+Survivor's Elegy has worldgen compatibility with Incendium, including some of Incendium's biomes as valid locations for structure placement and other mechanic checks.

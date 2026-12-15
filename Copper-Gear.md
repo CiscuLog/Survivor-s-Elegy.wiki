@@ -1,4 +1,4 @@
-Copper Gear has gained some properties.
+Copper Gear has gained some properties. The textures of copper items have been redesigned to feature a different copper color. Worn Armor has been retextured to look more scrap-like.
 
 ## Oxidization
 Copper gear will oxidize over time when worn on the hand or any armor slot. Each item will go through the 4 stages of oxidization, each stage lasting around 25 minutes on tools, and 50 on armor.
@@ -8,6 +8,8 @@ Each item will check the oxidization levels of the rest of the armor items and t
 Oxidation will be halted if the entity wearing the copper gear is standing on a honeycomb block. On the other hand, oxidation will be 5 times faster if the entity wearing it is underwater or standing in rain.
 
 This feature is purely cosmetic, and doesn't change any significant characteristics of the item.
+
+Custom items can integrate into the Oxidisation progress by following the following [data format](https://github.com/CiscuLog/Survivor-s-Elegy/tree/main/addon_examples/oxidisable_items/data/addon/loot_table).
 
 ## Electrical Discharges
 Copper armor can store electrical charges on them to be released when an entity hits the player to hurt the attacker.

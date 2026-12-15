@@ -8,8 +8,6 @@ Chests on Pillager Outposts will always contain 1 Guide.
 
 Chests on Stronghold Libraries have a 30% chance of containing 1 Guide.
 
-Chests on Mansions have a small chance of containing Guides.
-
 ## Use
 ### Crafting
 It can be used as the book of an Enchanting Table recipe.

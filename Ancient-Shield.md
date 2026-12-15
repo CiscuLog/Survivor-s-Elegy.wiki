@@ -1,6 +1,6 @@
 An Ancient Shield, also known as Copper Shield or Prismarine Shield, is a rare defensive item able to bounce projectiles back.
 
-It resembles a prismarine slab with copper linings, with a big sheet of copper in the front and a copper spiral in the lower back of the shield.
+It resembles a prismarine slab with copper linings, with a big sheet of copper in the front and a copper spiral in the lower back of the shield. Ancient Shields will turn the item frame they're hung on invisible.
 
 ## Obtaining
 ### Loot

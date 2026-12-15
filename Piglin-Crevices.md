@@ -1,4 +1,4 @@
-Piglin crevices are structures found throughout the nether dimension. It features a split blackstone tower held together by chains. This tower is populated with multitude of piglins and piglin brutes.
+Piglin crevices are structures found in the nether dimension, on Crimson Forests and Nether Wastes. It features a split blackstone tower held together by chains. This tower is populated with multitude of piglins and piglin brutes.
 # Points of interest
 Piglin crevice rooms are the only place to find piglin decorative banners. Those are hung on the walls of different rooms.
 

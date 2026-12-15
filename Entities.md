@@ -12,7 +12,7 @@ Plant-like entities, voraciously hungry for Xp.
 ## Spectral
 Formed by Allays, Vexes, Phantoms, Ghasts and Happy Ghasts.
 
-Hurting a Spectral with items enchanted with or containing Curse of Vanishing will deal 75% damage extra.
+Hurting a Spectral with items enchanted with or containing Curse of Vanishing will deal 75% extra damage.
 
 # Vanilla changes
 ## Blazes
@@ -55,7 +55,7 @@ Walk nearly as fast as on land when underwater.
 
 If they wander next to Armorer, Toolsmith or Weaponsmith villagers, they will be slowly repaired. They can only be healed if they're not angry.
 ## Item Frames
-Will be invisible when displaying certain items (hoglin heads, zoglin heads, [shutters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Shutters) and [bee counters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Bee-Counter)).
+Will be invisible when displaying certain items (hoglin heads, zoglin heads, [blinds](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Blinds) and [bee counters](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Bee-Counter)).
 ## Illagers
 Will hold torches on their offhands if the area they're in is dark enough.
 
@@ -85,13 +85,10 @@ Baby Strays now exist. They either spawn on generation or from a [rotting](https
 ## Villagers
 Nitwits no longer exist.
 
-Novice Fishmongers can sell any [fish](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fishing#fish).
-
-Expert Cartographers will sell Dark Cave Explorer Maps leading to Ancient Cities. Master Armorers will sell [Chainmail Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Chainmail-Horse-Armor).
-
-Fletchers have been nerfed and will no longer trade emeralds for sticks. This can be toggled in the config menu.
-
-Librarians have been nerfed and no longer will trade mending books. This can be toggled in the config menu.
+* Novice Fishmongers can sell any [fish](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Fishing#fish).
+* Master Armorers will sell [Chainmail Horse Armor](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Chainmail-Horse-Armor).
+* Fletchers have been nerfed and will no longer trade emeralds for sticks. This can be toggled in the config menu.
+* Librarians have been nerfed and no longer will trade mending books. This can be toggled in the config menu.
 ## Wandering Traders
 Will always sell [Enchanter Guides](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanter's-Guide).
 

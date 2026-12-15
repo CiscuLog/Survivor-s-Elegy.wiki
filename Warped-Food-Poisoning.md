@@ -20,5 +20,7 @@ The player will lose 1 points of poisoning every minute. Staying on Warped Fores
 ### Drinking milk
 Drinking milk will remove 5p of poisoning.
 
+Milk Bottles from [Crop and Kettle](https://github.com/maybejake/crop-and-kettle/wiki/Milk-Bottles) will remove 1p of poisoning.
+
 ## Trivia
-The player will spawn with 19p of warped poisoning. This will be rarely noticed, as players would normally get passively cured before noticing any effects.
+The player will spawn with 19p of warped poisoning. This will be rarely noticed, as players would normally get passively cured before having the chance of eating warped food.
