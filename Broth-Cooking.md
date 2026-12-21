@@ -38,6 +38,8 @@ Adding an ingredient will also half the broth temperature.
 * Honey Bottles will remove poison effects in the broth
 * Chorus Fruit will add teleportation properties to the broth
 
+Effects added by food ingredients will extend the existing effects in the broth.
+
 ### Scooping
 A broth can be scooped using a bowl, glass bottle or bucket. Scooping using a bowl or glass bottle will decrease a single water level from the cauldron and take the proportional amount of the broth's properties. 
 
@@ -46,7 +48,9 @@ Scoping using a bucket will take the entire cauldron's contents. The resulting f
 A broth can only be scooped if it has a minimum of satiation. Attempting to scoop a broth with near to zero benefits will not work.
 
 ### Potion Effects
-A potion effect can be diluted into the broth and pass its properties to the scooped item. For this, the player must use a regular vanilla potion. Adding a potion to the cauldron will increase a single water level. Therefore, a potion can only be added if there is already water in the cauldron, but is not full. Multiple potion effects can be added, and all will be transfered to the finished product. 
+A potion effect can be diluted into the broth and pass its properties to the scooped item. For this, the player must use a regular vanilla potion. Adding a potion to the cauldron will increase a single water level. Therefore, a potion can only be added if there is already water in the cauldron, but is not full. 
+
+Multiple potion effects can be added, and all will be transfered to the finished product. However, all potions will be added separately, meaning they won't extend the duration or potency of existing effects. Potions won't interfere with the effects added by food ingredients either.
 
 A cauldron that has a potion effect will display generic potion particles emanating from the broth, the same color as the water. Those can be deactivated by adding a phantom membrane to the broth.
 
