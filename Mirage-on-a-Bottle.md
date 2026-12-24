@@ -2,7 +2,7 @@ Mirages are decoration entities used to add hovering intangible item displays in
 
 ## Obtaining
 ### Crafting
-A Mirage on a Bottle can be crafted with a bottle, an amethyst shard, a phantom membrane and a popped chorus fruit.
+A Mirage in a Bottle can be crafted with a bottle, an amethyst shard, a phantom membrane and a popped chorus fruit.
 
 ## Usage
 ### Item Display

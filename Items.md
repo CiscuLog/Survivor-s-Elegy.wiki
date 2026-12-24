@@ -37,7 +37,7 @@
 * [Blinds](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Blinds)
 * [Enchanter Book](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Enchanter's-Guide)
 * [Introductory Booklet](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Survivor's-Elegy-Introductory-Booklet)
-* [Mirage on a Bottle](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Mirage-on-a-Bottle)
+* [Mirage in a Bottle](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Mirage-on-a-Bottle)
 * [Withered Bones](https://github.com/CiscuLog/Survivor-s-Elegy/wiki/Entities#wither-skeletons)
 
 # Administrator tools
